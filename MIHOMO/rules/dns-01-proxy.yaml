@@ -10,6 +10,8 @@ payload:
 - DOMAIN,heads4-ak-spotify-com.akamaized.net
 - DOMAIN,http-intake.logs.us5.datadoghq.com
 - DOMAIN,o1158394.ingest.us.sentry.io
+- DOMAIN,o207216.ingest.sentry.io
+- DOMAIN,o207216.ingest.us.sentry.io
 - DOMAIN,o33249.ingest.sentry.io
 - DOMAIN,o33249.ingest.us.sentry.io
 - DOMAIN,openai.qualtrics.com
@@ -124,6 +126,7 @@ payload:
 - DOMAIN-SUFFIX,openai.com.cdn.cloudflare.net
 - DOMAIN-SUFFIX,openai.org
 - DOMAIN-SUFFIX,openai.org.
+- DOMAIN-SUFFIX,openaimerge.com
 - DOMAIN-SUFFIX,opensource.guide
 - DOMAIN-SUFFIX,ota-cache1.googlezip.net
 - DOMAIN-SUFFIX,ota-cache2.googlezip.net
@@ -145,6 +148,7 @@ payload:
 - DOMAIN-SUFFIX,repo.new
 - DOMAIN-SUFFIX,safebrowsing.googleapis.com
 - DOMAIN-SUFFIX,scdn.co
+- DOMAIN-SUFFIX,searchgpt.com
 - DOMAIN-SUFFIX,sndcdn.com
 - DOMAIN-SUFFIX,sora.com
 - DOMAIN-SUFFIX,sora.com.

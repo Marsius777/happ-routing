@@ -4,6 +4,7 @@ payload:
 - DOMAIN-SUFFIX,apple-icloud.cn
 - DOMAIN-SUFFIX,appleicloud.cn
 - DOMAIN-SUFFIX,applemx-icloud.com
+- DOMAIN-SUFFIX,apps.apple.com
 - DOMAIN-SUFFIX,captive.apple.com
 - DOMAIN-SUFFIX,certs-lb.apple.com.akadns.net
 - DOMAIN-SUFFIX,certs.apple.com
@@ -12,6 +13,7 @@ payload:
 - DOMAIN-SUFFIX,crl.apple.com
 - DOMAIN-SUFFIX,crl3.digicert.com
 - DOMAIN-SUFFIX,crl4.digicert.com
+- DOMAIN-SUFFIX,downloaddispatch.itunes.apple.com
 - DOMAIN-SUFFIX,fcs-keys-pub-prod.cdn-apple.com
 - DOMAIN-SUFFIX,gdmf-ados.apple.com
 - DOMAIN-SUFFIX,gdmf.apple.com
@@ -65,10 +67,12 @@ payload:
 - DOMAIN-SUFFIX,identity.apple.com
 - DOMAIN-SUFFIX,ig.apple.com
 - DOMAIN-SUFFIX,ios-icloud.com
+- DOMAIN-SUFFIX,iosapps.itunes.apple.com
 - DOMAIN-SUFFIX,me.com
 - DOMAIN-SUFFIX,mesu.apple.com
 - DOMAIN-SUFFIX,myicloud.net
 - DOMAIN-SUFFIX,mylcloud.net
+- DOMAIN-SUFFIX,mzstatic.com
 - DOMAIN-SUFFIX,ocsp-lb.apple.com.akadns.net
 - DOMAIN-SUFFIX,ocsp.apple.com
 - DOMAIN-SUFFIX,ocsp.digicert.cn
@@ -77,6 +81,8 @@ payload:
 - DOMAIN-SUFFIX,ocsp2.apple.com
 - DOMAIN-SUFFIX,oscdn.apple.com
 - DOMAIN-SUFFIX,osrecovery.apple.com
+- DOMAIN-SUFFIX,osxapps.itunes.apple.com
+- DOMAIN-SUFFIX,phobos.apple.com
 - DOMAIN-SUFFIX,push.apple.com
 - DOMAIN-SUFFIX,qwapi.com
 - DOMAIN-SUFFIX,skl.apple.com

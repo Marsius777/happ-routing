@@ -194,10 +194,10 @@ payload:
 - DOMAIN-SUFFIX,apple-icloud.cn
 - DOMAIN-SUFFIX,appleicloud.cn
 - DOMAIN-SUFFIX,applemx-icloud.com
+- DOMAIN-SUFFIX,apps.apple.com
 - DOMAIN-SUFFIX,appstorrent.ru
 - DOMAIN-SUFFIX,arc-apac.msn.com
 - DOMAIN-SUFFIX,arkhangelsk.ru
-- DOMAIN-SUFFIX,artstation.com
 - DOMAIN-SUFFIX,asia-pay.ru
 - DOMAIN-SUFFIX,astrakhan.ru
 - DOMAIN-SUFFIX,auth-nsdi.ru
@@ -380,6 +380,7 @@ payload:
 - DOMAIN-SUFFIX,dota2.wmsj.cn
 - DOMAIN-SUFFIX,download.microsoft.com
 - DOMAIN-SUFFIX,download.visualstudio.microsoft.com
+- DOMAIN-SUFFIX,downloaddispatch.itunes.apple.com
 - DOMAIN-SUFFIX,dqrpb9wgowsf5.cloudfront.net
 - DOMAIN-SUFFIX,drweb.ru
 - DOMAIN-SUFFIX,ds0h3roq6wcgc.cloudfront.net
@@ -541,6 +542,7 @@ payload:
 - DOMAIN-SUFFIX,investalfabank.com
 - DOMAIN-SUFFIX,invitro.ru
 - DOMAIN-SUFFIX,ios-icloud.com
+- DOMAIN-SUFFIX,iosapps.itunes.apple.com
 - DOMAIN-SUFFIX,ip.sb
 - DOMAIN-SUFFIX,ipapi.is
 - DOMAIN-SUFFIX,ipify.org
@@ -715,6 +717,7 @@ payload:
 - DOMAIN-SUFFIX,mylcloud.net
 - DOMAIN-SUFFIX,mymts.ru
 - DOMAIN-SUFFIX,myspar.ru
+- DOMAIN-SUFFIX,mzstatic.com
 - DOMAIN-SUFFIX,n.cdn.cdek.shopping
 - DOMAIN-SUFFIX,n2.cdn.cdek.shopping
 - DOMAIN-SUFFIX,nalchik.ru
@@ -770,6 +773,7 @@ payload:
 - DOMAIN-SUFFIX,oryol.ru
 - DOMAIN-SUFFIX,oscdn.apple.com
 - DOMAIN-SUFFIX,osrecovery.apple.com
+- DOMAIN-SUFFIX,osxapps.itunes.apple.com
 - DOMAIN-SUFFIX,ozon.app
 - DOMAIN-SUFFIX,ozon.com
 - DOMAIN-SUFFIX,ozon.dev
@@ -787,6 +791,7 @@ payload:
 - DOMAIN-SUFFIX,perekrestok.ru
 - DOMAIN-SUFFIX,perm.ru
 - DOMAIN-SUFFIX,phicomm.me
+- DOMAIN-SUFFIX,phobos.apple.com
 - DOMAIN-SUFFIX,pic.rutubelist.ru
 - DOMAIN-SUFFIX,pimg.mycdn.me
 - DOMAIN-SUFFIX,pin.it

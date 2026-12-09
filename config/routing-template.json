@@ -47,6 +47,7 @@
     "geosite:soundcloud",
     "geosite:spotify",
     "geosite:anthropic",
+    "domain:adblockplus.org",
     "domain:anthropic.com.",
     "domain:anthropic.team.",
     "domain:claude.ai.",

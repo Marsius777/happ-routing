@@ -102,7 +102,7 @@ jobs:
           TAG="$(date -u +%Y%m%d%H%M)"
           echo "tag=$TAG" >> "$GITHUB_OUTPUT"
           python3 scripts/build_routing.py --tag "$TAG"
-          python3 -c 'import qrcode; qrcode.make(open("HAPP/ROUTING.DEEPLINK").read().strip()).save("HAPP/ROUTING.QR.png")'
+          python3 scripts/build_qr.py
 
       - name: Commit and tag
         if: steps.changes.outputs.skip == 'false'

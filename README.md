@@ -50,7 +50,7 @@ MIHOMO/                        ← default.yaml и rules/* (генерирует
 5. После сборки в репозитории появятся:
    - `HAPP/ROUTING.DEEPLINK` — ссылка `happ://routing/add/…` (ручное добавление);
    - `HAPP/ROUTING.ONADD.DEEPLINK` — ссылка `happ://routing/onadd/…` (для подписки: добавляет и сразу активирует);
-   - `HAPP/ROUTING.QR.png` — QR-код для сканирования из Happ;
+   - `HAPP/ROUTING.QR.png` — QR-код для сканирования из Happ, если ссылка помещается в QR;
    - `release/geosite.dat`, `release/geoip.dat` + GitHub Release с тегом-датой.
 
 ## Подключение к панели 3x-ui

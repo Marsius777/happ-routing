@@ -26,6 +26,7 @@ payload:
 - DOMAIN,spotify.map.fastlylb.net
 - DOMAIN-REGEX,^chatgpt-async-webps-prod-\S+-\d+\.webpubsub\.azure\.com$
 - DOMAIN-REGEX,^github-production-release-asset-[0-9a-zA-Z]{6}\.s3\.amazonaws\.com$
+- DOMAIN-SUFFIX,adblockplus.org
 - DOMAIN-SUFFIX,ads.twitch.tv
 - DOMAIN-SUFFIX,android-safebrowsing.google.com
 - DOMAIN-SUFFIX,android.clients.google.com

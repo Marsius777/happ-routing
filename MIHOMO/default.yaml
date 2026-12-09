@@ -258,6 +258,7 @@ rules:
 - RULE-SET,geosite-soundcloud,PROXY
 - RULE-SET,geosite-spotify,PROXY
 - RULE-SET,geosite-anthropic,PROXY
+- DOMAIN-SUFFIX,adblockplus.org,PROXY
 - DOMAIN-SUFFIX,anthropic.com.,PROXY
 - DOMAIN-SUFFIX,anthropic.team.,PROXY
 - DOMAIN-SUFFIX,claude.ai.,PROXY

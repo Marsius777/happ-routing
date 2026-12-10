@@ -5842,7 +5842,7 @@ osu.ppy.sh$osxapps.itunes.apple.com
 cn%!thumbnail-hamivideo.cdn.hinet.net!tlmr-hamivideo2.cdn.hinet.nettmdb-image-prod.b-cdn.net!tmdb-web-image-prod.b-cdn.net&"tvcastlive-hamivideo.cdn.hinet.net,(ubisoft-orbit-savegames.s3.amazonaws.com,(ubisoft-uplay-savegames.s3.amazonaws.com'#ubisoft.siteintercept.qualtrics.comubistatic1-a.akamaihd.netubistatic10-a.akamaihd.netubistatic11-a.akamaihd.netubistatic12-a.akamaihd.netubistatic13-a.akamaihd.netubistatic14-a.akamaihd.netubistatic15-a.akamaihd.netubistatic16-a.akamaihd.netubistatic17-a.akamaihd.netubistatic18-a.akamaihd.netubistatic19-a.akamaihd.netubistatic2-a.akamaihd.netubistatic20-a.akamaihd.netubistatic21-a.akamaihd.netubistatic22-a.akamaihd.netubistatic23-a.akamaihd.netubistatic24-a.akamaihd.netubistatic3-a.akamaihd.netubistatic4-a.akamaihd.netubistatic5-a.akamaihd.netubistatic6-a.akamaihd.netubistatic7-a.akamaihd.netubistatic8-a.akamaihd.netubistatic9-a.akamaihd.net7+universal-activity-service.itunes.apple.com
 cn upp.itunes.apple.com
 cn*&videos-rockstargames-com.akamaized.netvod-abematv.akamaized.net3/wb-agora-hydra-file-storage-k1.s3.amazonaws.com#weblive-hamivideo.cdn.hinet.net$ weblivea-hamivideo.cdn.hinet.net$ webvodad-hamivideo.cdn.hinet.netws.audioscrobbler.com62(^|\.)apiproxy-device-prod-nlb-.+\.amazonaws\.com$73(^|\.)apiproxy-website-nlb-prod-.+\.amazonaws\.com$1-(^|\.)dualstack\.apiproxy-.+\.amazonaws\.com$40(^|\.)dualstack\.ichnaea-web-.+\.amazonaws\.com$($^[0-9]+vod-adaptive\.akamaized\.net$^ewcdn[0-9]+\.nowe\.com$ ^hses[1-7]?\.akamaized\.net$
-Äí
+ ì
 CATEGORY-ENTERTAINMENT-CN11222.cn123u.com13a.com	17173.com17173cdn.com
 172mix.com17k.com
 17roco.com	18183.com1905.com
@@ -5859,10 +5859,15 @@ osu.ppy.sh$osxapps.itunes.apple.com
 97ting.com9game.cn
 9xgame.com9xsecndns.cnaamgame.comaamgame.mobiaamgame.netaamsmart.comabdf002.com
 ac.funaccxiaoheihe.comacfun.cn	acfun.netacfunchina.cnacfunchina.comacfunchina.net
-acg.tvacgvideo.comactivity-wbsj.comactivity-zhendingtech.com ad.api.3g.youku.com
+acg.tvacgvideo.comactivity-wbsj.comactivity-zhendingtech.comad-cdn.qingting.fm
+adsad-cdn.qtfm.cn
+ads ad.api.3g.youku.com
 ads$ad.api.mobile.youku.com
 adsad.m.iqiyi.com
 ads ad.mobile.youku.com
+adsad.qingting.fm
+ads
+ad.qtfm.cn
 ads ad.tencentmusic.com
 ads/adashx.ut.youku.com
 ads
@@ -5870,6 +5875,8 @@ osu.ppy.sh$osxapps.itunes.apple.com
 adsadbkwai.com
 ads
 adkwai.com
+ads!adlaunch.qingting.fm
+adsadlaunch.qtfm.cn
 ads"ads.service.kugou.com
 ads"adse.wsa.ximalaya.com
 adsadse.ximalaya.com
@@ -5992,7 +5999,7 @@ pplive.com
 ppsimg.compptv.comproximabeta.compubghelper.com
 pubgno1.cnpubgtool.comqdmm.com
 qidian.com	qimao.com
-qingque.cnqingting.fm	qishui.cn
+qingque.cnqingting.fmqingtingfm.com	qishui.cn
 qishui.comqishui.com.cnqishuimusic.cnqishuimusic.com.cnqiyi.comqiyipic.com	qm989.com	qmniu.com	qq163.com	qq163.netqqgameapp.comqqmusic.comqqtf.comqtfm.cn	quehu.com	qwapp.topqwdjapp.com
 qy.netqznovel.comqznovelpic.comqznovelstatic.comqznovelvod.comreadnovel.comrealcybertron.com3report.tencentmusic.com
 ads
@@ -9405,7 +9412,7 @@ cmbuat.com	cmburl.cn cmbwinglungbank.com
 !cncmf.bizcmf.ltdcmfchina.com
 cmfunds.cn
 joying.comtest-cignacmb.com
-ÍÑ
+¥Ü
 CN	00cdn.com0123456789.com0379home.com
 055110.com	05sun.com0759job.com
 100.me	10010.com	100bt.com100offer.com
@@ -9499,7 +9506,9 @@ abc-ca.comabchina.comabdf002.comabhouses.com
 acg.tvacgdraw.comacgvideo.comacjs.aliyun.com
 adsacloudrender.comactivity-dy.comactivity-wbsj.comactivity-zhendingtech.comactivity01.comactivity02.comactivity03.comactivity04.comactivity05.comactivitybyte.com
 acwifi.net
-acwing.com ad.api.3g.youku.com
+acwing.comad-cdn.qingting.fm
+adsad-cdn.qtfm.cn
+ads ad.api.3g.youku.com
 ads$ad.api.mobile.youku.com
 adsad.api.moji.com
 adsad.browser.qq.com
@@ -9508,7 +9517,10 @@ acwing.com ad.api.3g.youku.com
 adsad.m.iqiyi.com
 ads	ad.mi.com
 ads ad.mobile.youku.com
+adsad.qingting.fm
 ads	ad.qq.com
+ads
+ad.qtfm.cn
 adsad.qun.qq.com
 adsad.sina.com.cn
 ads ad.tencentmusic.com
@@ -9554,6 +9566,8 @@ adacpp.com0adash-c.m.taobao.com
 ads adimg.uve.weibo.com
 ads
 adkwai.com
+ads!adlaunch.qingting.fm
+adsadlaunch.qtfm.cn
 ads
 admin5.comadmincdn.comadmob.xiaomi.com
 ads%admusicpic.music.126.net
@@ -10613,7 +10627,7 @@ qh-cdn.comqh24.com	qhcdn.com	qhimg.comqhimgs0.comqhi
 qhres2.comqhstatic.comqhupdate.com
 adsqiancangwms.comqiangbus.comqianjia.comqianliaowang.comqianlima.comqianlong.comqiantucdn.comqianuni.comqianwen.comqianwenai.comqianxin.comqianxincdn.comqianxuecloud.comqianxueyunke.comqianxun.comqianyierp.comqianzhan.comqiaobutang.comqiaqiafood.comqichacha.comqichamao.com
 qidian.com
-qie.tvqifeiye.comqifu.com	qifu.tech	qihoo.com	qihoo.netqihucdn.comqijiayoudao.net	qikoo.comqiku.comqikucdn.comqiluyidian.net	qimao.comqingcache.comqingcdn.comqingcloud.comqingdaochina.orgqingdaonews.comqingfuwu.comqingfuwucdn.comqingfuwucdn.netqingjiansoft.comqinglue.comqingping.coqingsongchou.comqingstor.comqingting.fmqingtingai.netqingtingtrip.comqingzhouip.com	qiniu.comqiniucdn.comqiniudn.comqiniudns.com
+qie.tvqifeiye.comqifu.com	qifu.tech	qihoo.com	qihoo.netqihucdn.comqijiayoudao.net	qikoo.comqiku.comqikucdn.comqiluyidian.net	qimao.comqingcache.comqingcdn.comqingcloud.comqingdaochina.orgqingdaonews.comqingfuwu.comqingfuwucdn.comqingfuwucdn.netqingjiansoft.comqinglue.comqingping.coqingsongchou.comqingstor.comqingting.fmqingtingai.netqingtingfm.comqingtingtrip.comqingzhouip.com	qiniu.comqiniucdn.comqiniudn.comqiniudns.com
 qiniup.com
 qishui.comqiumibao.comqiuwen.wiki	qixin.comqiyi.comqiyipic.com
 qiyukf.com
@@ -15530,7 +15544,7 @@ rss.owo.nzrss.wudifeixue.comrsshub.asailor.orgrsshub.email-onc
 cn, .+\.awsdns-cn-[0-9][a-e0-9]\.cn$
 cn)%.+\.dkr\.ecr\.[^\.]+\.amazonaws\.com$%^(.+\.)*zh\.okaapps\.com$
 cn($^[0-9]+vod-adaptive\.akamaized\.net$=9^chatgpt-async-webps-prod-\S+-\d+\.webpubsub\.azure\.com$^ewcdn[0-9]+\.nowe\.com$HD^github-production-release-asset-[0-9a-zA-Z]{6}\.s3\.amazonaws\.com$ ^hses[1-7]?\.akamaized\.net$
-”Ô	
+ùÒ	
 GEOLOCATION-CN0033.cn	00cdn.com0123456789.com0379home.com
 055110.com	05sun.com0759job.com
 100.me	10010.com10010.com.cn10044.cn10086.cn10099.com.cn	100bt.com100offer.com
@@ -15637,7 +15651,9 @@ abc-ca.comabchina.comabdf002.comabhouses.com
 acg.tvacgab.cnacgdraw.comacgvideo.comacimg.cnacjs.aliyun.com
 adsacloudrender.comactivity-dy.comactivity-wbsj.comactivity-zhendingtech.comactivity01.comactivity02.comactivity03.comactivity04.comactivity05.comactivitybyte.com
 acwifi.net
-acwing.com ad.api.3g.youku.com
+acwing.comad-cdn.qingting.fm
+adsad-cdn.qtfm.cn
+ads ad.api.3g.youku.com
 ads$ad.api.mobile.youku.com
 adsad.api.moji.com
 adsad.browser.qq.com
@@ -15646,7 +15662,10 @@ acwing.com ad.api.3g.youku.com
 adsad.m.iqiyi.com
 ads	ad.mi.com
 ads ad.mobile.youku.com
+adsad.qingting.fm
 ads	ad.qq.com
+ads
+ad.qtfm.cn
 adsad.qun.qq.com
 adsad.sina.com.cn
 ads ad.tencentmusic.com
@@ -15692,6 +15711,8 @@ adacpp.com0adash-c.m.taobao.com
 ads adimg.uve.weibo.com
 ads
 adkwai.com
+ads!adlaunch.qingting.fm
+adsadlaunch.qtfm.cn
 ads
 admin5.comadmincdn.comadmob.xiaomi.com
 ads%admusicpic.music.126.net
@@ -16940,7 +16961,7 @@ qhres2.comqhstatic.comqhupdate.com
 qidian.com
 qie.tvqifeiye.comqifu.com	qifu.tech	qihoo.com	qihoo.net
 qihuapi.cnqihucdn.comqijiayoudao.net	qikoo.comqiku.comqikucdn.comqiluyidian.net	qimao.comqingcache.comqingcdn.comqingcloud.comqingdaochina.orgqingdaonews.comqingfuwu.cnqingfuwu.comqingfuwuapi.cnqingfuwucdn.comqingfuwucdn.netqingjiansoft.comqinglue.comqingping.co
-qingque.cnqingsongchou.comqingstor.comqingting.fmqingtingai.netqingtingtrip.comqingzhouip.com	qiniu.comqiniucdn.comqiniudn.comqiniudns.com
+qingque.cnqingsongchou.comqingstor.comqingting.fmqingtingai.netqingtingfm.comqingtingtrip.comqingzhouip.com	qiniu.comqiniucdn.comqiniudn.comqiniudns.com
 qiniup.com	qishui.cn
 qishui.comqishui.com.cnqishuimusic.cnqishuimusic.com.cnqiumibao.comqiuwen.wikiqiuwenbaike.cn	qixin.comqiyi.comqiyipic.comqiyou.cn
 qiyukf.com
@@ -20781,9 +20802,16 @@ d
 y
 	QINGCLOUDfrontwize.comqingcache.comqingcloud.comqingstor.comroutewize.com
 yunify.com
-*
+Ù
 
-QINGTINGFMqingting.fmqtfm.cn
+QINGTINGFMad-cdn.qingting.fm
+adsad-cdn.qtfm.cn
+adsad.qingting.fm
+ads
+ad.qtfm.cn
+ads!adlaunch.qingting.fm
+adsadlaunch.qtfm.cn
+adsqingting.fmqingtingfm.comqtfm.cn
 Æ
 QINIUqbox.me	qiniu.comqiniucdn.comqiniudn.comqiniudns.com
 qiniup.com	qnsdk.com	qnssl.comstaticfile.netstaticfile.org

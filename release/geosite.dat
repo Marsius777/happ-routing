@@ -289,7 +289,7 @@ srtcdn.nettl88.net
 cn
 ;
 AKIKOakikocorp.cnemoriko.comsukasuka.cn
-∑X
+ıX
 ALIBABA11222.cn1688.com25pp.com	56che.com56xiniao.com	88cha.com	95095.com9game.cn9xsecndns.cna-map.cna-map.co
 a-map.link	a-map.vipa.alimama.cn
 adsaaid.umeng.com
@@ -384,12 +384,12 @@ b2byao.com$baichuan-sdk.alicdn.com
 ads	bazai.com	bcvbw.com0c-adash.m.taobao.com
 ads
 	telemetrycainiao-inc.comcainiao.comcainiao.com.cncainiaoyizhan.comccs.umeng.com
-adscdngslb.com	cheng.xincloudeagle.cncn-beijing.aliyuncs.comcn-chengdu.aliyuncs.comcn-guangzhou.aliyuncs.comcn-hangzhou.aliyuncs.com%cn-hongkong.aliyuncs.com
+adscdngslb.com	cheng.xincloudeagle.cncn-beijing.aliyuncs.com cn-beijing.maas.aliyuncs.comcn-chengdu.aliyuncs.comcn-guangzhou.aliyuncs.comcn-hangzhou.aliyuncs.com%cn-hongkong.aliyuncs.com
 !cncn-shanghai.aliyuncs.com,cnlogs.umeng.com
 ads
 	telemetry1cnlogs.umengcloud.com
 ads
-	telemetrycnzz.comcueme.cndamai.cndanniao.comdayu.comddurl.to
+	telemetrycnzz.comcueme.cndamai.cndanniao.comdashscope.aliyuncs.comdayu.comddurl.to
 dfkhgj.comdianwoda.cndianwoda.comdingding.xindingstore.cndingtalk.cndingtalk.comdingtalk.netdingtalkapps.comdingtalkcloud.comdoctoryou.aidoctoryou.cndongting.comdoservice.com
 dratio.com3dualstack-logs.amap.com
 ads
@@ -539,7 +539,7 @@ zuodao.com'account-cn.alibabacloud.com
 cn
 d
 ALIGAMES9game.cnaligames.comjiaoyimao.cnjiaoyimao.comlingxigames.com
-à
+∆
 ALIYUNacjs.aliyun.com
 ads?#adash-emas.cn-hangzhou.aliyuncs.com
 ads
@@ -553,8 +553,8 @@ aliyun.comaliyuncdn.comaliyuncdn.netaliyunfile.comaliyun
 !cnatanx.alicdn.com
 adsatanx2.alicdn.com
 ads$baichuan-sdk.alicdn.com
-adscdngslb.comcn-beijing.aliyuncs.comcn-chengdu.aliyuncs.comcn-guangzhou.aliyuncs.comcn-hangzhou.aliyuncs.com%cn-hongkong.aliyuncs.com
-!cncn-shanghai.aliyuncs.com	fcapp.runhichina.comhotfix-api.aliyuncs.comica-alliance.orgkunlunaq.comkunlunar.comkunlunca.comkunluncan.comkunlunea.comkunlungem.comkunlungr.comkunlunhuf.comkunlunle.comkunlunli.comkunlunno.comkunlunpi.comkunlunra.comkunlunsa.comkunlunsc.comkunlunsl.comkunlunso.comkunlunta.comkunlunvi.comkunlunwe.comlog-global.aliyuncs.commxhichina.commyalicdn.com&nbsdk-baichuan.alicdn.com
+adscdngslb.comcn-beijing.aliyuncs.com cn-beijing.maas.aliyuncs.comcn-chengdu.aliyuncs.comcn-guangzhou.aliyuncs.comcn-hangzhou.aliyuncs.com%cn-hongkong.aliyuncs.com
+!cncn-shanghai.aliyuncs.comdashscope.aliyuncs.com	fcapp.runhichina.comhotfix-api.aliyuncs.comica-alliance.orgkunlunaq.comkunlunar.comkunlunca.comkunluncan.comkunlunea.comkunlungem.comkunlungr.comkunlunhuf.comkunlunle.comkunlunli.comkunlunno.comkunlunpi.comkunlunra.comkunlunsa.comkunlunsc.comkunlunsl.comkunlunso.comkunlunta.comkunlunvi.comkunlunwe.comlog-global.aliyuncs.commxhichina.commyalicdn.com&nbsdk-baichuan.alicdn.com
 ads,oss-ap-northeast-1.aliyuncs.com
 !cn,oss-ap-northeast-2.aliyuncs.com
 !cn(oss-ap-south-1.aliyuncs.com
@@ -1364,14 +1364,15 @@ route53.cn
 cn8,.+\.awsdns-cn-[0-9][0-9]\.(biz|com|net|top)$
 cn, .+\.awsdns-cn-[0-9][a-e0-9]\.cn$
 cn
-÷ 
+é 
 AZURE	21vbc.com
 cn21vbluecloud.com
 cn21vbluecloud.net
 cnaadrm.cn
 cn	aadrm.comaggresmart.com
 cnapihub-internal.cn
-cn$appserviceenvironment.cn
+cn0applicationinsights.azure.com
+	telemetry$appserviceenvironment.cn
 cnazchcdna.com
 cnazchcdnb.com
 cnazchcdnc.com
@@ -1419,7 +1420,8 @@ route53.cn
 cn	azure.com	azure.netazurecomcdn.netazurecomm.netazurecontainer.ioazurecosmos.netazurecosmosdb.comazurecosmosdb.infoazurecosmosdb.netazurecr-test.cn
 cn
 azurecr.cn
-cnazuredatabricks.netazuredevopslaunch.comazuredigitaltwin.comazuredigitaltwins.comazuredigitaltwins.netazuredns-prd.infoazuredns-prd.orgazureedge-test.netazureedge.netazureedge.usazurefd.netazurehdinsight.cn
+cn
+azurecr.ioazuredatabricks.netazuredevopslaunch.comazuredigitaltwin.comazuredigitaltwins.comazuredigitaltwins.netazuredns-prd.infoazuredns-prd.orgazureedge-test.netazureedge.netazureedge.usazurefd.netazurehdinsight.cn
 cnazureiotcentral.comazureiotsolutions.comazureiotsuite.cn
 cnazureiotsuite.comazuremresolver.cn
 cnazureplanetscale.infoazureplanetscale.netazureprivatedns.cn
@@ -1436,8 +1438,7 @@ b3itech.cn
 cnchinacloudapp.cn
 cnchinacloudsites.cn
 cncosmosdb.infocosmosdb.netdevopsms.comgotcosmos.com hdinsightservices.cn
-cn3 in.applicationinsights.azure.com
-	telemetry$ management-azure-devices-int.net4(management-azure-devices-provisioning.cn
+cnint-azure-api.net$ management-azure-devices-int.net4(management-azure-devices-provisioning.cn
 cn'management-azure-devices.cn
 cn management-azure-devices.netmcchcdn.com
 cnmgmt-azure-api.cn
@@ -1457,26 +1458,24 @@ b3itech.cn
 cntrafficmanager.nettrustcenter.cn
 cntryfunctions.comwindowsazure.cn
 cnwindowsazure.com!windowsazurestatus.cn
-cnazure.microsoft.com"azuremarketplace.microsoft.com3 dc.applicationinsights.azure.com
-	telemetry5"live.applicationinsights.azure.com
-	telemetry
+cnazure.microsoft.com"azuremarketplace.microsoft.com
 H
 B3LOG	b3log.orgb3logfile.com
 hacpai.com	ld246.com
 Ö
 BAHAMUTbahamut.akamaized.netbahamut.com.twgamer.com.twgamer-cds.cdn.hinet.netgamer2-cds.cdn.hinet.net
-œ
+ì
 BAIDU
 91.comadscdn.baidu.com
 adsadx.xiaodutv.com
 adsafd.baidu.com
 adsafdconf.baidu.com
-ads
-aipage.comantpcdn.comapollo.auto	baidubaidu-cdn.cnbaidu-cdn.combaidu-cdn.netbaidu.cn	baidu.combaidu.com.cnbaiduapp.combaidubce.combaidubcr.combaiducontent.combaidupcs.combaidustatic.combaiduyuncdn.cnbaiduyuncdn.combaiduyuncdn.net
+ads	aipage.cn
+aipage.comantpcdn.comapollo.auto	baidubaidu-cdn.cnbaidu-cdn.combaidu-cdn.netbaidu.cn	baidu.combaidu.com.cnbaiduapp.combaidubce.combaidubcr.combaiducontent.combaidupcs.combaidustatic.combaiduyijian.combaiduyuncdn.cnbaiduyuncdn.combaiduyuncdn.net
 baifae.com#baifen.music.baidu.com
 adsbaifubao.com
 bce-cdn.cnbce-cdn.combce-cdn.net
-bcebos.combcelive.combdcloudapi.com	bdimg.combdstatic.combdtjrcv.com	bdurl.net	bdycdn.cn
+bcebos.combcehost.combcelive.combdcloudapi.com	bdimg.combdstatic.combdtjrcv.com	bdurl.net	bdycdn.cn
 bdycdn.net	bdydns.cn
 bdydns.com
 bdydns.netbzclk.baidu.com
@@ -1487,7 +1486,7 @@ bdydns.netbzclk.baidu.com
 ads!cpro.baidustatic.com
 adscpu.baidu.com
 adscstm.baidu.com
-ads	dlnel.com	dlnel.orgdrmcmm.baidu.com
+ads	cysuo.com	dlnel.com	dlnel.orgdrmcmm.baidu.com
 ads	duapp.com	duapp.net
 duapps.comduiwai.baidu.com
 ads dup.baidustatic.com
@@ -1927,13 +1926,21 @@ byd3c3.combymj.io
 bytick.com7$ffbbbdc6d3c353211fe2ba39c9f744cd.com
 	telemetry6#ffe390afd658c19dcbf707e0597b846d.de
 	telemetrywsot2022.combybit-exchange.github.iobybit.ada.support
-¯ú
+¯û
 	BYTEDANCE	365yg.com99uri.cn	99uri.comactivity-dy.comactivity-wbsj.comactivity-zhendingtech.comactivity01.comactivity02.comactivity03.comactivity04.comactivity05.comactivitybyte.comad.toutiao.com
+ads(ads-api.tiktok.com
+!cn
+ads'ads-sg.tiktok.com
+!cn
+ads$ads.tiktok.com
+!cn
 adsai-guardrail.comai-guardrail.com.cnai-kaleidoscope.comaigc-cloud.com
 aihst8.com
-aka815.netali-api-test.netali-gtm-01.netali-gtm-pressure.comali-restore.netamemv.cn	amemv.com	amemv.net*analytics.tiktok.com
-!cn
-adsanycross.comapi-building.fun applogcdn.com
+aka815.netali-api-test.netali-gtm-01.netali-gtm-pressure.comali-restore.netamemv.cn	amemv.com	amemv.net3analytics-sg.tiktok.com
+!cn
+	telemetry0analytics.tiktok.com
+!cn
+	telemetryanycross.comapi-building.fun applogcdn.com
 	telemetryarco.designark-doc-resources.cnauto-validation.comawemeughun.comawemeuglang.comawemeugsoul.comawemeugwave.com	baike.combaikevod.combaseopendev.combdactivity.com
 bdcglb.combdcgslb.com
 bdcgtm.com
@@ -1960,7 +1967,9 @@ byteoc.combyteorg.combyteorge.combyteoversea.com
 byteurl.cnbytevalk.combytevcloudapi.combytevcloudvod.combytevdn-boe.combytevdn.combytewebservice.com
 bytexns.cnbytexns.combytexns.netbytexopen.combytexservice.comcache4ever.comcache666.com	capcut.cn
 capcut.com
+!cncapcutapi.com
 !cncapcutcdn-us.com
+!cncapcutstatic.com
 !cncdnbuild.comcdnbuild.netcdndns1.comcdndns2.comcelersyn.comchangdunovel.comcici.com
 !cn
 ciciai.com
@@ -1974,7 +1983,7 @@ cozeide.cncozesdk.comcozetest.cncozetest2.cncozetest3.cn
 dcdapp.comdig.bdurl.net
 adsdola.com
 !cndongchedi.comdongchediapp.comdoubao-dev.com
-doubao.comdoubaoapps.comdoubaocdn.comdoubo03.com
+doubao.comdoubao.linkdoubaoapps.comdoubaocdn.comdoubo03.com
 doudou.com
 douyin.comdouyinact.comdouyinact.netdouyincdn.comdouyincloud.netdouyincloud.rundouyinec.comdouyinfe.comdouyinliving.comdouyinmusicpromotion.comdouyinpay.comdouyinpic.comdouyinstatic.comdouyinvod.comdraftstatic.com	druid.vipduoshan.comdycloud.rundycloudbk.comecombdapi.comecombdimg.comecombdstatic.comecombdvod.comedge-byted.comedgeceler.comemr-volces.com-extlog.snssdk.com
 ads
@@ -2187,7 +2196,7 @@ piapro.netsnowmiku.com
 2
 CATEGORY-ADS
 ad.mail.rualt-ad.mail.ru
-ˇ
+Ï	
 CATEGORY-ADS-ALL1rx.io
 ads7box.vip
 adsad-delivery.net
@@ -2208,8 +2217,7 @@ adjust.com
 ads clearbitscripts.com
 ads!contextual.media.net
 adscpmstar.com
-ads	datayi.cngetsentry.comgio.ren
-giocdn.com	growin.cngrowingio.cngrowingio.comhttpool.com
+adshttpool.com
 ads	lijit.com
 adsmfadsrvr.com
 adsmgid.com
@@ -2223,13 +2231,7 @@ giocdn.com	growin.cngrowingio.cngrowingio.comhttpool.com
 adsopenxmarket.asia
 ads
 presage.io
-adspubmatic.co.jppubmatic.comsegment.com
-ads
-segment.io
-adssegmenthub.com
-adssegmentify.com
-adssentry-cdn.com
-sentry.dev	sentry.io	sigmob.cn
+adspubmatic.co.jppubmatic.com	sigmob.cn
 ads
 sigmob.com
 adsspotxchange.com
@@ -2242,7 +2244,7 @@ ssacdn.com
 unimhk.com
 ads	upapi.net
 ads
-ãZ
+„Z
 CATEGORY-ADS-AND-TELEMETRY	51.la
 ad.mail.ru0adash-c.m.taobao.com
 ads
@@ -2284,10 +2286,14 @@ ad.mail.ru0adash-c.m.taobao.com
 ads
 	telemetry,alogus.umeng.com
 ads
-	telemetryalt-ad.mail.ru-analytics.163.com
+	telemetryalt-ad.mail.ru3analytics-sg.tiktok.com
+!cn
+	telemetry-analytics.163.com
 ads
 	telemetry7analytics.cloud.unity3d.com
 ads
+	telemetry0analytics.tiktok.com
+!cn
 	telemetry6analytics.vpc.duolingo.com
 ads
 	telemetry4api-secure.amplitude.com
@@ -2313,7 +2319,7 @@ ad.mail.ru0adash-c.m.taobao.com
 ads
 	telemetry0appmetrica.yango.com
 ads
-	telemetry(apptracer.ru
+	telemetryappsflyer.comappsflyersdk.com(apptracer.ru
 ads
 	telemetry7assistant-api.amplitude.com
 ads
@@ -2330,15 +2336,11 @@ ad.mail.ru0adash-c.m.taobao.com
 ads
 	telemetry,beaconcdn.qq.com
 ads
-	telemetry6browser.events.data.msn.cn
-ads
-	telemetry7browser.events.data.msn.com
-ads
 	telemetry)btrace.qq.com
 ads
 	telemetry(bugly.qq.com
 ads
-	telemetry0c-adash.m.taobao.com
+	telemetrybugsnag.com0c-adash.m.taobao.com
 ads
 	telemetry-cdn.amplitude.com
 ads
@@ -2371,7 +2373,7 @@ ad.mail.ru0adash-c.m.taobao.com
 ads
 	telemetry2data.mistat.xiaomi.com
 ads
-	telemetry,dc-conf-o.api.leiniao.com
+	telemetry	datayi.cn,dc-conf-o.api.leiniao.com
 	telemetry,dc-conf-t.api.leiniao.com
 	telemetry'dc-o.api.leiniao.com
 	telemetry'dc-t.api.leiniao.com
@@ -2390,7 +2392,8 @@ ad.mail.ru0adash-c.m.taobao.com
 	telemetry+fclog.baidu.com
 ads
 	telemetry
-flurry.com,gs.amplitude.com
+flurry.comfreshmarketer.comgetsentry.comgio.ren
+giocdn.com	growin.cngrowingio.cngrowingio.com,gs.amplitude.com
 ads
 	telemetry/gs.eu.amplitude.com
 ads
@@ -2402,12 +2405,12 @@ flurry.com,gs.amplitude.com
 ads
 	telemetry5h-adashx4yt.ut.taobao.com
 ads
-	telemetry8htrace.wetvinfo.com
+	telemetry
+hotjar.com8htrace.wetvinfo.com
 !cn
 ads
 	telemetry.ifacelog.iqiyi.com
 ads
-	telemetry3 in.applicationinsights.azure.com
 	telemetry6insights-collector.gog.com
 ads
 	telemetry-lab.amplitude.com
@@ -2440,7 +2443,7 @@ flurry.com,gs.amplitude.com
 ads
 	telemetry+lstat.youku.com
 ads
-	telemetry0m-adash.m.taobao.com
+	telemetryluckyorange.com0m-adash.m.taobao.com
 ads
 	telemetry,mbdlog.iqiyi.com
 ads
@@ -2463,7 +2466,7 @@ mmstat.com
 ads
 	telemetry-monitor.uu.qq.com
 ads
-	telemetry)mtrace.qq.com
+	telemetrymouseflow.com)mtrace.qq.com
 ads
 	telemetry+p-log.ykimg.com
 ads
@@ -2496,11 +2499,17 @@ mmstat.com
 ads
 	telemetry/sbeacon.sina.com.cn
 ads
-	telemetry+sentry.d.mi.com
+	telemetrysegment.com
+ads
+segment.io
+adssegmenthub.com
+adssegmentify.com
+adssentry-cdn.com+sentry.d.mi.com
 ads
 	telemetry/sentry.d.xiaomi.net
 ads
-	telemetry0sentry.music.163.com
+	telemetry
+sentry.dev	sentry.io0sentry.music.163.com
 ads
 	telemetry shuqistat.com
 	telemetry(slog.sina.cn
@@ -2568,12 +2577,8 @@ mmstat.com
 ads
 	telemetry8browser-intake-datadoghq.com
 ads
-	telemetryB/copilot-telemetry-service.githubusercontent.com
-	telemetry:'copilot-telemetry.githubusercontent.com
 	telemetry?$crashlyticsreports-pa.googleapis.com
 cn
-	telemetry3 dc.applicationinsights.azure.com
-	telemetry/dc.services.visualstudio.com
 	telemetry/disney.my.sentry.io
 ads
 	telemetry:error-tracking.megamarket.tech
@@ -2584,7 +2589,6 @@ mmstat.com
 	telemetry1firebaselogging.googleapis.com
 	telemetry5"incoming-telemetry.thunderbird.net
 	telemetry1incoming.telemetry.mozilla.org
-	telemetry5"live.applicationinsights.azure.com
 	telemetry/log-sdk.gifshow.com
 ads
 	telemetry.log.strm.yandex.ru
@@ -2619,7 +2623,6 @@ mmstat.com
 ads
 	telemetry>"o4504926511693824.ingest.sentry.io
 ads
-	telemetry/rt.services.visualstudio.com
 	telemetry8rtlog3-applog-hl.fqnovel.com
 ads
 	telemetry5rtlog3-applog.fqnovel.com
@@ -2671,6 +2674,8 @@ mmstat.com
 ads
 	telemetry/stats.vk-portal.net
 ads
+	telemetry&stats.wordpress.com
+	telemetrystats.wp.com
 	telemetry8tracing-http.megamarket.tech
 ads
 	telemetry1update.crashlytics.com
@@ -2786,22 +2791,23 @@ youmind.aiyoumind.comyoumind.site8browser-intake-datadoghq.com
 ads
 	telemetry!openai.qualtrics.com
 ads openaiapi-site.azureedge.net&"openaiassets.blob.core.windows.net2.openaicom-api-bdcpf8c6d2e9atf6.z01.azurefd.netopenaicom.imgix.net1-openaicomproductionae4b.blob.core.windows.net'#ppl-ai-file-upload.s3.amazonaws.compplx-res.cloudinary.com62production-copilot-host-westus.webpubsub.azure.com.*production-openaicom-storage.azureedge.net%!servd-anthropic-website.b-cdn.net=9^chatgpt-async-webps-prod-\S+-\d+\.webpubsub\.azure\.com$
-ë
+ò
 CATEGORY-AI-CNai-indeed.comaispeech.com
 antafu.com	antaq.com
-aorizon.cnapi-building.funappmiaoda.comaskdiandian.combaichuan-ai.combigmodel.cnbuilding.funbutterfly-static.cnbutterflyai.cn
+aorizon.cnapi-building.funappmiaoda.comaskdiandian.combaichuan-ai.combigmodel.cnbuilding.funbutterfly-static.cnbutterflyai.cnchat.baidu.com
 chatglm.cnchatterfly.cnchatterfly.tencent.comchatterflycdn.comclawhub-mirror.comcodebuddy.cncoze-dns-01.comcoze.cn
 coze.email	coze.sitecozeapp.netcozebaas.cncozebuild.comcozecdn.comcozedeploy.com	cozefn.cn
 cozeide.cncozesdk.comcozetest.cncozetest2.cncozetest3.cncueme.cndbbuilding.fundeepseek.comdeepseeksvc.comdiandianlife.topdoubao-dev.com
-doubao.comdoubaoapps.comdoubaocdn.com
+doubao.comdoubao.linkdoubaoapps.comdoubaocdn.com
 doudou.com
 dui.aiduiopen.com	dumate.cnfavonis.cloudfavonis.comfavonis.spacefaxingbao.comhailuoai.comhappyhorse.cnhappyshrimp.cnhi-butterfly.cn
 hivoice.cnhunyuan.tencent.cominstreet.comkakaxing.comkechuangai.comkimi.comkling-ai.comklingai.com
-liblib.artliblib.cloud	liblib.tvlinka2a.netmaoxiangai.commarscode.cnmarscode.com.cnmarvis.qq.commcbaas.workmcdemo.showmchost.guru	mcprev.cnmcpworld.commeta.law	metaso.cnmiaibox.com	miaoda.cnmiaoyanai.commimo.mi.commimo.xiaomi.comminimaxi.commoonshot.cnmyparallelstory.comn.cn
-namiso.comnia-teams.comobriccloud.comobricclouddw.comoceancloudapi.compicpic-ai.cnpixeldance.comqianwen.aliyun.comqianwen.comqianwenai.comrwkv.cnrwkv.comsafeskill.cnsenseaudio.cnsenseavatar.comsensecore.cnsensefoundry.cnsensenova.cnsensetime.comshunjing.xinskillhub.cnsleeplesshorizon.cnstepfun.com
+liblib.artliblib.cloud	liblib.tvlinka2a.netmaoxiangai.commarscode.cnmarscode.com.cnmarvis.qq.commcbaas.workmcdemo.showmchost.guru	mcprev.cnmcpworld.commeta.law	metaso.cnmiaibox.com	miaoda.cnmiaoyanai.commimo.mi.commimo.xiaomi.com
+minimax.cnminimaxi.commodelscope.cnmoonshot.cnmyparallelstory.comn.cn
+namiso.comnia-teams.comobriccloud.comobricclouddw.comoceancloudapi.compicpic-ai.cnpixeldance.comqianwen.aliyun.comqianwen.comqianwenai.comqianwenaiapi.comrwkv.cnrwkv.comsafeskill.cnsenseaudio.cnsenseavatar.comsensecore.cnsensefoundry.cnsensenova.cnsensetime.comshunjing.xinsiliconflow.cnskillhub.cnsleeplesshorizon.cnstepfun.com
 tabbit.com
 tapnow.toptcwqqdy.gurutiangong.cntongyi.aliyun.com
-tongyi.comtrae.cntrae.com.cn	trae.guruunisound.comwenxin.baidu.comworkbuddy.cnworkbuddy.hostxiaoaiassist.comxiaohuanxiong.comxiaomimimo.comxiezuocat.comxinghuo.xfyun.cnxingyeai.comyoma.cnyuanbao.tencent.comyuanqi.tencent.comyunzhisheng.cn	yzsgo.comz.ai
+tongyi.comtrae.cntrae.com.cn	trae.guruunisound.comwenxin.baidu.comworkbuddy.cnworkbuddy.hostxiaoaiassist.comxiaohuanxiong.comxiaomimimo.comxiezuocat.comxinghuo.xfyun.cnxingyeai.comyiyan.baidu.comyoma.cnyuanbao.tencent.comyuanqi.tencent.comyunzhisheng.cn	yzsgo.comz.ai
 zhiexa.com
 zhipuai.cnzhipucn.comai.zhaomi.cncueme-api.quark.cn
 à
@@ -3259,8 +3265,14 @@ wangsu.com
 wscdns.comwscdns.info
 wscdns.org	wsdvs.com	wsglb.com	wsglb.netwswebcdn.comwswebpic.com
 yundun.com
-∆b
-CATEGORY-CN-EXPAT&ae-ad-1.myhuaweicloud.com
+µd
+CATEGORY-CN-EXPAT(ads-api.tiktok.com
+!cn
+ads'ads-sg.tiktok.com
+!cn
+ads$ads.tiktok.com
+!cn
+ads&ae-ad-1.myhuaweicloud.com
 !cn
 ae-rus.net
 !cnaedns.ru
@@ -3317,9 +3329,11 @@ ae-rus.net
 !cnalihealth.hk
 !cn	alipay.hk
 !cnalipaymo.com
-!cn*analytics.tiktok.com
-!cn
-adsanker-in.com
+!cn3analytics-sg.tiktok.com
+!cn
+	telemetry0analytics.tiktok.com
+!cn
+	telemetryanker-in.com
 !cn	anker.com
 !cnankersolix.com
 !cn$ap-bangkok.myqcloud.com
@@ -3385,7 +3399,9 @@ auxair.com
 !cn!ca.file.myqcloud.com
 !cn
 capcut.com
+!cncapcutapi.com
 !cncapcutcdn-us.com
+!cncapcutstatic.com
 !cnccbintl.com.hk
 !cnccbseoul.com
 !cn#chinatelecomglobal.com
@@ -3707,7 +3723,7 @@ telega.one
 telegra.phtelegram-cdn.orgtelegram.dogtelegram.metelegram.orgtelegram.spacetelegramdownload.com
 telesco.petemp-mail.org
 tg.devton.org	tx.meui-portal.de	uicdn.comuimserv.netusercontent.dev	vbcdn.com	vbcdn.net	vector.imviber.co	viber.comviber.me	wa.mewatchanimeattheoffice.comwhatsapp-plus.infowhatsapp-plus.mewhatsapp-plus.netwhatsapp.ccwhatsapp.comwhatsapp.infowhatsapp.netwhatsapp.orgwhatsapp.tvwhatsappbrand.comwhispersystems.org:6discord-attachments-uploads-prd.storage.googleapis.com#hammerandchisel.ssl.zendesk.com
-•“
+”“
 CATEGORY-COMPANIES
 01.org0emm.com1-account.com1010.com.hk10xfotolia.com
 123-hp.com123dapp.com123dappipad.com123dartisan.com123dcatch.com123dcircuits.com123dcreature.com123dcreaturenews.com123ddesign.com123ddoodler.com123dmake.com123dnews.com123dpro.com123dpro.net123dsculpt.com123hplaserjet.com1drv.com1drv.ms	1e100.net	1thek.com	1ucrs.com20yearsoffea.com265.com
@@ -4266,7 +4282,7 @@ radeon.comradian6.comrapidprototyping-cadcam.comraponlinerevie
 cnrazerzone.jp
 rdtcdn.comreachtheworldonfacebook.com	react.comreactjs.comreactjs.orgreality-computing.comrealitykings.comrealpeople-realprojects.comrealpeoplerealprojects.comrealtyverif.rurealviz.comrecoiljs.orgreconinstruments.comreconjet.com
 redkix.comredtube.comredtube.com.brredtubepremium.comredzonechannel.com	reg.cloudreg.com
-reg.ruregisteridm.comrelap.mail.ru
+reg.ruregisteridm.comregprivate.rurelap.mail.ru
 adsrelateiq.comrenderingtoolkit.orgrenovacionxboxlive.com
 renshu.comreport-megafon.ruresearchintel.comrespawnbyrazer.comrestream-media.netrestream.ruretimer.com&"revenue-performance-management.com	revit.comrevitcc.comrevitsucks.net
 revolv.comridepenguin.com
@@ -4329,7 +4345,7 @@ ss-inf.net
 ss2.usssdevrd.comssl-images-amazon.comssttest.net
 st.com
 stadia.devstarlink.comstarship-ent.comstatic-cisco.comstatic-storage.netstatic-verizon.comstaticflickr.comstaticmy.comstats.microsoft.comstatuspage.iostcroixmosquito.comstcroixmosquitoproject.comsteelbrick.comstingrayengine.com%stmicroelectronics.com.cn
-cnstorage.live.comstorageclassmemory.iostorageclassmemory.orgstore.core.windows.netstudiodell.comstudiolico.comstudioncorp.comstudiopaint.comstudiosucks.comstudywatchbyverily.comstudywatchbyverily.orgstuidok110.comstxmosquito.comstxmosquitoproject.comstxmosquitoproject.netstxmosquitoproject.orgsubmittal-log.comsummerstage.rusummitceo.rusun.comsundanceignite2016.comsundayready.comsupersrv.desupport-uber.comsupportfacebook.com!sustainablebuildingstudio.com sustainabledesigncouncil.com sustainabledesigncouncil.netsuxiebu.com	suzuri.jpswcdn.apple.comswdist.apple.comswdownload.apple.comsweb.ruswiss-machining.comswiss-turn.comswscan.apple.comsymantec.comsymantecliveupdate.comsynaptic.netsynergyse.comsynology.cn
+cnstorage.live.comstorageclassmemory.iostorageclassmemory.orgstore.core.windows.netstudiodell.comstudiolico.comstudioncorp.comstudiopaint.comstudiosucks.comstudywatchbyverily.comstudywatchbyverily.orgstuidok110.comstxmosquito.comstxmosquitoproject.comstxmosquitoproject.netstxmosquitoproject.orgsubmittal-log.comsummerstage.rusummitceo.rusun.comsundanceignite2016.comsundayready.comsuno.aisuno.comsupersrv.desupport-uber.comsupportfacebook.com!sustainablebuildingstudio.com sustainabledesigncouncil.com sustainabledesigncouncil.netsuxiebu.com	suzuri.jpswcdn.apple.comswdist.apple.comswdownload.apple.comsweb.ruswiss-machining.comswiss-turn.comswscan.apple.comsymantec.comsymantecliveupdate.comsynaptic.netsynergyse.comsynology.cn
 cnsynology.comsynology.mesynologydownload.comsynologyupdate.comt-splines.com	t2.ru
 tail-f.com	tailf.comtalantix.rutamtam.chattandberg-china.comtandberg.comtarantool.iotarantoolplus.rutarget.my.com
 adstarget.vk.ru
@@ -4864,11 +4880,13 @@ rs.mail.ru
 cn^ewcdn[0-9]+\.nowe\.com$
 §
 CATEGORY-CONSENT-MANAGEMENTappconsent.ioaxept.iocdn-cookieyes.comconsentmanager.netconsentpro.comcookiebot.comcookielaw.orgcookiepro.comcookieyes.comonetrust.com	osano.com	termly.iotrustarc.comusercentrics.eu
-÷
-CATEGORY-CONTAINER
+Ó
+CATEGORY-CONTAINER
+azurecr.cn
+cn
 azurecr.io	docker.ioecr.aws
 gcr.ioghcr.iomcr.microsoft.comquay.ioregistry.gitlab.comregistry.k8s.io)%.+\.dkr\.ecr\.[^\.]+\.amazonaws\.com$
-Ÿ$
+Á$
 CATEGORY-CRYPTOCURRENCY1inch.ioaave.comasproex.comasproexapi.combase.orgbestchange.combestchange.netbestchange.ru
 binance.ccbinance.charitybinance.cloud
 binance.cobinance.combinance.info
@@ -4896,7 +4914,7 @@ hbabit.com
 hbfile.nethtx.com	huobi.comhuobi.me	huobi.prohuobi.schuobiasia.viphuobigroup.comhuobitoken.comhyperliquid.xyz	infura.io	invity.ioisafepal.com
 kraken.com
 kraken.onl
-kucoin.comkucoin.pluskurs.expertlighter.exchangelighter.xyzlitecoin.orglocalbitcoins.comlocalbitcoinschain.commaple.financemegaeth.com	merkl.xyzmetalpha.financemetamask.iomexc.comexc.commexcsensors.commytokenapi.comnexo.comnexo.ionftstatic.comnodereal.iooasis.iookex.com
+kucoin.comkucoin.pluskurs.expertlighter.exchangelighter.xyzlitecoin.orglocalbitcoins.comlocalbitcoinschain.commaple.financemegaeth.com	merkl.xyzmetalpha.financemetamask.iomexc.comexc.commexcsensors.commytokenapi.comnano.orgnexo.comnexo.ionftstatic.comnodereal.iooasis.iookex.com
 oklink.com
 cnokx-dns.comokx-dns1.comokx-dns2.com
 okx.acokx.cabokx.comokx.com.cdn.cloudflare.netonekey-asset.com	onekey.soonekeycn.comonemoment.cconfinality.io
@@ -4927,7 +4945,7 @@ pgafan.netpoint2this.com
 pointto.us privatizehealthinsurance.netquicksytes.comread-books.orgredirectme.netsecuritytactics.comservebeer.comserveblog.netservecounterstrike.comserveexchange.comserveftp.comservegame.comservehalflife.comservehttp.comservehumour.comserveirc.comserveminecraft.netservemp3.comservep2p.comservepics.comservequake.comservesarcasm.comsslip.iostufftoread.com	sytes.nettheworkpc.com
 traefik.me
 ufcfan.orgunusualperson.comviewdns.net	webhop.mewebredirect.orgworkisboring.com	zapto.org
-πt
+öu
 CATEGORY-DEV
 01.orgaccountkit.com
 acpica.comadaptivecards.ioadventofcode.com
@@ -4935,7 +4953,9 @@ ai-sdk.devalmalinux.orgalpinelinux.orgamp.devampproject.
 ads
 	telemetryandroidandroid.comandroidify.com
 apache.orgapi-extractor.com
-apisof.netappcenter.msapple-cloudkit.comapple-mapkit.comappleswift.comarchlinux.dearchlinux.orgarchlinux.pagearchlinuxarm.orgarchlinuxcn.orgartixlinux.orgaskubuntu.comatom.ioatscaleconference.com
+apisof.netappcenter.msapple-cloudkit.comapple-mapkit.comappleswift.comarchlinux.dearchlinux.orgarchlinux.pagearchlinuxarm.orgarchlinuxcn.orgartixlinux.orgaskubuntu.comatom.ioatscaleconference.com
+azurecr.cn
+cn
 azurecr.io
 badgen.netbintray.combitvise.com
 blazor.netblogoverflow.combmonkeys.netboldgrid.combootstrapcdn.combotframework.combotorch.orgbraventures.combraveux.combrew.sh
@@ -5055,6 +5075,8 @@ webkit.orgwebkitgtk.orgweblate.orgwebobjects.comwebsite-
 	telemetryfirebase.googleapis.com#firebaseappcheck.googleapis.com*&firebaseappdistribution.googleapis.com%!firebaseapptesters.googleapis.com,(firebasedynamiclinks-ipv4.googleapis.com,(firebasedynamiclinks-ipv6.googleapis.com'#firebasedynamiclinks.googleapis.com)%firebaseinappmessaging.googleapis.com($firebaseinstallations.googleapis.com4!firebaselogging-pa.googleapis.com
 	telemetry1firebaselogging.googleapis.com
 	telemetry+'firebaseperusertopics-pa.googleapis.com'#firebaseremoteconfig.googleapis.com.*gitlab-assets.oss-cn-hongkong.aliyuncs.com73notary-submissions-prod.s3-accelerate.amazonaws.com62notary-submissions-prod.s3.us-west-2.amazonaws.com#p-events-delivery.akamaized.netpackages.microsoft.com poshtestgallery.cloudapp.net"psg-int-centralus.cloudapp.netpsg-int-eastus.cloudapp.netrink.hockeyapp.net/rt.services.visualstudio.com
+	telemetry&stats.wordpress.com
+	telemetrystats.wp.com
 	telemetry*&sundry-star-net-geo.trafficmanager.net1update.crashlytics.com
 cn
 	telemetry+'vscode-sync-insiders.trafficmanager.net"vscode-sync.trafficmanager.net vscode.blob.core.windows.net."vscode.download.prss.microsoft.com
@@ -5491,22 +5513,30 @@ yeshen.com
 %CATEGORY-ENTERPRISE-QUERY-PLATFORM-CNaiqicha.baidu.com
 aiqicha.cnaiqicha.comjindidata.comqcc.comqichacha.comqichamao.com	qixin.comqyyjt.cntianyancha.comx315.com
 xcc.cnxinchacha.com
-óı
+˘ˆ
 CATEGORY-ENTERTAINMENT100classicbooks.com
 112263.com!12diasdepresentesdeitunes.com12diasderegalosdeitunes.cl12diasderegalosdeitunes.co!12diasderegalosdeitunes.co.cr!12diasderegalosdeitunes.co.ni!12diasderegalosdeitunes.co.ve12diasderegalosdeitunes.com"12diasderegalosdeitunes.com.co"12diasderegalosdeitunes.com.hn"12diasderegalosdeitunes.com.ni"12diasderegalosdeitunes.com.ve12diasderegalosdeitunes.cr12diasderegalosdeitunes.gt12diasderegalosdeitunes.hn12diasderegalosdeitunes.pe 12joursdecadeauxdeitunes.com2025copy.com20thcenturystudios.com20thcenturystudios.com.au20thcenturystudios.com.br20thcenturystudios.jp
 24h.tv
 2k.com2kcoretech.online2kct.onl2kgames.com2ksports.com2kweb.online3lateral.com
 4gamer.net4gamers.com.tw
 573.jp	777tv.net7tv.app
-7tv.io	9anime.cz	9anime.id	9anime.to	9anime.wsa4e8s8k3.map2.ssl.hwcdn.netabc-studios.comabc.comabcnews.comabema-tv.comabema.ioabema.tvabematv.co.jpabow.jpac-pocketcamp.comacesofthunder.netactivematter.gameactivision.comactivisionblizzard.comactivisionblizzardmedia.comads-pixiv.net
+7tv.io	9anime.cz	9anime.id	9anime.to	9anime.wsa4e8s8k3.map2.ssl.hwcdn.netabc-studios.comabc.comabcnews.comabema-tv.comabema.ioabema.tvabematv.co.jpabow.jpac-pocketcamp.comacesofthunder.netactivematter.gameactivision.comactivisionblizzard.comactivisionblizzardmedia.com(ads-api.tiktok.com
+!cn
+adsads-pixiv.net
+ads'ads-sg.tiktok.com
+!cn
+ads$ads.tiktok.com
+!cn
 adsadventuresbydisney.com	adx.promo
 age.tv	agedm.app	agedm.orgagedm.tvagefans.com
 agemys.orgaiv-cdn.netakiba-souken.comamazonprimevideo.cn
 cn#amazonprimevideo.com.cn
 cnamazonprimevideos.comamazonvideo.ccamazonvideo.comamc.comamcn.comamcnetworks.comamcplus.comamdgaming.comameba.jpamebame.comamebaownd.comamebaowndme.com	ameblo.jpamediateka.ru
-amiibo.com*analytics.tiktok.com
-!cn
-adsangelbeats.jp
+amiibo.com3analytics-sg.tiktok.com
+!cn
+	telemetry0analytics.tiktok.com
+!cn
+	telemetryangelbeats.jp
 anigema.jpanimedao-tv.comanthemgame.comanthemthegame.comao3.orgapexlegends.com
 appget.comapple-itunes.cn
 cnapplemusic.berlinapplemusic.coapplemusic.comapplemusic.com.auapplemusic.hamburgapplemusic.wangapplemusicconnect.comapplemusicfestival.comapplepodcasts.comappmedia.jparchiveofourown.comarchiveofourown.netarchiveofourown.orgarcraiders.comargo-bdp.com	arma3.comarmaplatform.comartstorm.com
@@ -5650,7 +5680,7 @@ roblox.org	roblox.ph	roblox.pt	roblox.sk	roblox.tv	robl
 cnshopdisney.comshops-disney.comshowtime.comshowtimeanytime.comsierragames.com
 sih-db.comsih.appsilicagame.comsimcity-buildit.comsimcity.comsimg.jp
 skate2.comsketchfab.comskinswap.comskylanders.comsledgehammergames.com	sling.comslinginternational.comsmartstream.ne.jpsmotreshka.tv
-sndcdn.comsnk-corp.co.jpsnk-corp.infosnkesports.comsnkplaymore.infosnmc.iosnowmiku.comsolidstate.comsonematic.netsonemic.comsonyclassics.com sonyentertainmentnetwork.comsonypictures.comsonypicturesanimation.comsonypicturesmuseum.comsonypicturesstudios.comsonypicturestelevision.com#sonypicturestelevisiongames.comsorcerersarena.comsoundcloud.cloudsoundcloud.comspaindisney.comspearhead.krspeedhunters.comspeedrun.comspigotmc.orgsplatoon2tournament.com	spore.comspoti.fispotify-everywhere.comspotify.comspotify.com.edgesuite.netspotify.designspotify.linkspotifycdn.comspotifycdn.netspotifycharts.comspotifycodes.comspotifyforbrands.comspotifyforvendors.comspotifyjobs.comspyjinx.comspyrothedragon.com	sqool.netsquadbusters.comssx3.comst.dl.bscstorage.netst.dl.eccdnx.comst.dl.pinyuncloud.comstar-brasil.comstar-conflict.comstar-latam.comstarcraft.comstarcraft2.comstarfox.comstargazer-games.comstarott.comstarplus.comstart.rustarwars.comstarwarsbattlefront.comstarwarsbattlefront2.comstarwarsfallenorder.com#starwarsgalacticstarcruiser.comstarwarsjedifallenorder.comstarwarskids.comstarwarstheoldrepublic.comsteam-api.comsteam-chat.comsteam.apac.qtlglb.comsteam.cdn.on.netsteam.cdn.orcon.net.nzsteam.cdn.slingshot.co.nzsteam.cdn.webra.rusteam.eca.qtlglb.comsteam.naeu.qtlglb.comsteam.ru.qtlglb.comsteam.tvsteamchina.com*&steamcloudsweden.blob.core.windows.netsteamcommunity.comsteamcontent.comsteamdb.infosteamdeck.comsteamgames.comsteaminventoryhelper.comsteampeek.husteampowered.comsteampowered.com.8686c.comsteamserver.netsteamstatic.com.8686c.comsteamunlocked.netsteamusercontent.comstellasora.globalstellasora.jpstreamingdisney.netsubscene.comsupercell.comsupercell.netsupercellcreators.comsupercellgames.comsupercellid.comsupercellstore.comsupermario.comsupermario3dworld.com!supermariobros.com.cn
+sndcdn.comsnk-corp.co.jpsnk-corp.infosnkesports.comsnkplaymore.infosnmc.iosnowmiku.comsolidstate.comsonematic.netsonemic.comsonyclassics.com sonyentertainmentnetwork.comsonypictures.comsonypicturesanimation.comsonypicturesmuseum.comsonypicturesstudios.comsonypicturestelevision.com#sonypicturestelevisiongames.comsorcerersarena.comsoundcloud.cloudsoundcloud.comspaindisney.comspearhead.krspeedhunters.comspeedrun.comspigotmc.orgsplatoon2tournament.com	spore.comspoti.fispotify-everywhere.comspotify.comspotify.com.edgesuite.netspotify.designspotify.linkspotifycdn.comspotifycdn.netspotifycharts.comspotifycodes.comspotifyforbrands.comspotifyforvendors.comspotifyjobs.comspyjinx.comspyrothedragon.com	sqool.netsquadbusters.comssx3.comst.dl.bscstorage.netst.dl.eccdnx.comst.dl.pinyuncloud.comstar-brasil.comstar-conflict.comstar-latam.comstarcraft.comstarcraft2.comstarfox.comstargazer-games.comstarott.comstarplus.comstarrails.comstart.rustarwars.comstarwarsbattlefront.comstarwarsbattlefront2.comstarwarsfallenorder.com#starwarsgalacticstarcruiser.comstarwarsjedifallenorder.comstarwarskids.comstarwarstheoldrepublic.comsteam-api.comsteam-chat.comsteam.apac.qtlglb.comsteam.cdn.on.netsteam.cdn.orcon.net.nzsteam.cdn.slingshot.co.nzsteam.cdn.webra.rusteam.eca.qtlglb.comsteam.naeu.qtlglb.comsteam.ru.qtlglb.comsteam.tvsteamchina.com*&steamcloudsweden.blob.core.windows.netsteamcommunity.comsteamcontent.comsteamdb.infosteamdeck.comsteamgames.comsteaminventoryhelper.comsteampeek.husteampowered.comsteampowered.com.8686c.comsteamserver.netsteamstatic.com.8686c.comsteamunlocked.netsteamusercontent.comstellasora.globalstellasora.jpstreamingdisney.netsubscene.comsuno.aisuno.comsupercell.comsupercell.netsupercellcreators.comsupercellgames.comsupercellid.comsupercellstore.comsupermario.comsupermario3dworld.com!supermariobros.com.cn
 cnsupermariogalaxy.comsupermariorun.comsuperpapermario.comsupersmashbros.cn
 cn!supersmashbros.com.cn
 cnsupr.clsupremacy.comsupremacy.netswjedifallenorder.com	swjfo.com	swtor.com	swtor.netsyosetu.comtake2games.com
@@ -5880,7 +5910,7 @@ osu.ppy.sh$osxapps.itunes.apple.com
 cn%!thumbnail-hamivideo.cdn.hinet.net!tlmr-hamivideo2.cdn.hinet.nettmdb-image-prod.b-cdn.net!tmdb-web-image-prod.b-cdn.net&"tvcastlive-hamivideo.cdn.hinet.net,(ubisoft-orbit-savegames.s3.amazonaws.com,(ubisoft-uplay-savegames.s3.amazonaws.com'#ubisoft.siteintercept.qualtrics.comubistatic1-a.akamaihd.netubistatic10-a.akamaihd.netubistatic11-a.akamaihd.netubistatic12-a.akamaihd.netubistatic13-a.akamaihd.netubistatic14-a.akamaihd.netubistatic15-a.akamaihd.netubistatic16-a.akamaihd.netubistatic17-a.akamaihd.netubistatic18-a.akamaihd.netubistatic19-a.akamaihd.netubistatic2-a.akamaihd.netubistatic20-a.akamaihd.netubistatic21-a.akamaihd.netubistatic22-a.akamaihd.netubistatic23-a.akamaihd.netubistatic24-a.akamaihd.netubistatic3-a.akamaihd.netubistatic4-a.akamaihd.netubistatic5-a.akamaihd.netubistatic6-a.akamaihd.netubistatic7-a.akamaihd.netubistatic8-a.akamaihd.netubistatic9-a.akamaihd.net7+universal-activity-service.itunes.apple.com
 cn upp.itunes.apple.com
 cn*&videos-rockstargames-com.akamaized.netvod-abematv.akamaized.net3/wb-agora-hydra-file-storage-k1.s3.amazonaws.com#weblive-hamivideo.cdn.hinet.net$ weblivea-hamivideo.cdn.hinet.net$ webvodad-hamivideo.cdn.hinet.netws.audioscrobbler.com62(^|\.)apiproxy-device-prod-nlb-.+\.amazonaws\.com$73(^|\.)apiproxy-website-nlb-prod-.+\.amazonaws\.com$1-(^|\.)dualstack\.apiproxy-.+\.amazonaws\.com$40(^|\.)dualstack\.ichnaea-web-.+\.amazonaws\.com$($^[0-9]+vod-adaptive\.akamaized\.net$^ewcdn[0-9]+\.nowe\.com$ ^hses[1-7]?\.akamaized\.net$
- ì
+óï
 CATEGORY-ENTERTAINMENT-CN11222.cn123u.com13a.com	17173.com17173cdn.com
 172mix.com17k.com
 17roco.com	18183.com1905.com
@@ -5926,11 +5956,13 @@ adkwai.com
 adsaichongzoo.cn
 aihst8.com
 aireads.cnaisee.tvaixifan.comaki-game.comaki-game2.com
-ali213.netaligames.comaliwx.com.cn	aliwx.netamemv.cn	amemv.com	amemv.netanimetamashi.cnanimetamashi.com
+ali213.netaligames.comaliwx.com.cn	aliwx.netallsaints.groupallsaints.siteallsaints.tvallsaintsapp.cnallsaintsm.comallsaintsmusic.comamemv.cn	amemv.com	amemv.netanimetamashi.cnanimetamashi.com
 anitabi.cn
 anitama.cnanitama.netanticheatexpert.comappeeres.comapple.www.letv.com
 ads	arcaea.cnark.letv.com
-adsarknights.comarknights.com.cnastral-vector.comatianqi.comatm.youku.com
+adsarknights.comarknights.com.cn	asofme.cn
+asofme.com
+asofone.cnasofone.comasofone.xyzastral-vector.comatianqi.comatm.youku.com
 adsawemeughun.comawemeuglang.comawemeugsoul.comawemeugwave.com
 b23.tvb612kaji.combaofeng.combaofeng.net
 baozou.combaozoumanhua.combattlecare.netbbtv.cnbcfmglobal.combemanicn.combenghuai.combestv.com.cnbestvcdn.cnbestvcdn.combestvcdn.com.cnbestvcdn.netbetastar.cn	bgwxc.combh3.combhsr.com	bigfun.cnbigfunapp.cnbiji.com	bili22.cnbili2233.cn	bili23.cn	bili33.cnbiliapi.combiliapi.netbilibili.ccbilibili.cnbilibili.combilibili.netbilibiligame.cnbilibiligame.cobilibiligame.netbilibilipay.cnbilibilipay.combilicdn1.combilicdn2.combilicdn3.combilicdn4.combilicdn5.combilicomic.combilicomics.combiligame.cobiligame.combiligame.net
@@ -6383,9 +6415,9 @@ reddit.comreddit.map.fastly.netredditblog.comreddithelp.com
 sis001.comsoyjak.party	soyjak.stspacebattles.comv2ex.cov2ex.comv2ex.proxda-cdn.comxda-developers.comxdaforums.comxdaimages.comxwbo.combbs.boingboing.net$ www.quora.com.cdn.cloudflare.net
 1
 CATEGORY-FORUMS-IRquera.ir	quera.org
-ø
+ﬂ
 CATEGORY-FORUMS-RU
-dtf.rujoyreactor.ccopennet.dev
+dtf.rujoyreactor.cc	li.ruliveinternet.ruopennet.dev
 opennet.ru	pikabu.ru
 prodota.rutischenko.su	vc.ru
 yap.ruyapfiles.ruyaplakal.com
@@ -6429,7 +6461,7 @@ yuelun.com
 cn$ uplaypc-s-ubisoft-ww.cdn.ubi.com!uplaypc-s-ubisoft.cdn.ubi.com2&uplaypc-s-ubisoft.cdn.ubionline.com.cn
 cnus.cdn.blizzard.comvalorant.dyn.riotcdn.net#valorant.secure.dyn.riotcdn.netwildrift.dyn.riotcdn.net#wildrift.secure.dyn.riotcdn.netxvcf1.xboxlive.comxvcf2.xboxlive.com xz.pphimalayanrt.com
 cn
-Ûø
+Ü¿
 CATEGORY-GAMES100classicbooks.com123u.com	17173.com17173cdn.com
 17roco.com
 1y.com	1ycdn.com
@@ -6518,7 +6550,7 @@ shyxhy.comsierragames.com
 sih-db.comsih.appsilicagame.comsimcity-buildit.comsimcity.com
 skate2.comsketchfab.comskinswap.com
 skland.com
-skland.netskydweller.cnskylanders.com	sl916.comsledgehammergames.comsnk-corp.co.jpsnk-corp.infosnkesports.comsnkplaymore.infosolidstate.com sonyentertainmentnetwork.comspearhead.krspeedhunters.comspeedrun.comspigotmc.orgsplatoon2tournament.com	spore.comspyjinx.comspyrothedragon.comsquadbusters.comssx3.comst.dl.bscstorage.netst.dl.eccdnx.comst.dl.pinyuncloud.comstar-conflict.comstarcraft.comstarcraft2.comstarfox.comstargazer-games.comstarwarsbattlefront.comstarwarsbattlefront2.comstarwarsfallenorder.comstarwarsjedifallenorder.comstarwarstheoldrepublic.comsteam-api.comsteam-chat.comsteam.apac.qtlglb.comsteam.cdn.on.netsteam.cdn.orcon.net.nzsteam.cdn.slingshot.co.nzsteam.cdn.webra.rusteam.eca.qtlglb.comsteam.naeu.qtlglb.comsteam.ru.qtlglb.comsteam.tvsteamchina.com*&steamcloudsweden.blob.core.windows.netsteamcommunity.comsteamcontent.comsteamdb.infosteamdeck.comsteamgames.comsteaminventoryhelper.comsteampeek.husteampowered.comsteampowered.com.8686c.comsteamserver.netsteamstatic.com.8686c.comsteamunlocked.netsteamusercontent.comstellasora.globalstellasora.jpsupercell.comsupercell.netsupercellcommunity.cnsupercellcreators.comsupercellgames.comsupercellid.comsupercellstore.comsupercellsupport.cnsupermario.comsupermario3dworld.com!supermariobros.com.cn
+skland.netskydweller.cnskylanders.com	sl916.comsledgehammergames.comsnk-corp.co.jpsnk-corp.infosnkesports.comsnkplaymore.infosolidstate.com sonyentertainmentnetwork.comspearhead.krspeedhunters.comspeedrun.comspigotmc.orgsplatoon2tournament.com	spore.comspyjinx.comspyrothedragon.comsquadbusters.comssx3.comst.dl.bscstorage.netst.dl.eccdnx.comst.dl.pinyuncloud.comstar-conflict.comstarcraft.comstarcraft2.comstarfox.comstargazer-games.comstarrails.comstarwarsbattlefront.comstarwarsbattlefront2.comstarwarsfallenorder.comstarwarsjedifallenorder.comstarwarstheoldrepublic.comsteam-api.comsteam-chat.comsteam.apac.qtlglb.comsteam.cdn.on.netsteam.cdn.orcon.net.nzsteam.cdn.slingshot.co.nzsteam.cdn.webra.rusteam.eca.qtlglb.comsteam.naeu.qtlglb.comsteam.ru.qtlglb.comsteam.tvsteamchina.com*&steamcloudsweden.blob.core.windows.netsteamcommunity.comsteamcontent.comsteamdb.infosteamdeck.comsteamgames.comsteaminventoryhelper.comsteampeek.husteampowered.comsteampowered.com.8686c.comsteamserver.netsteamstatic.com.8686c.comsteamunlocked.netsteamusercontent.comstellasora.globalstellasora.jpsupercell.comsupercell.netsupercellcommunity.cnsupercellcreators.comsupercellgames.comsupercellid.comsupercellstore.comsupercellsupport.cnsupermario.comsupermario3dworld.com!supermariobros.com.cn
 cnsupermariogalaxy.comsupermariorun.comsuperpapermario.comsupersmashbros.cn
 cn!supersmashbros.com.cn
 cnsupr.clsupremacy.comsupremacy.netswjedifallenorder.com	swjfo.com	swtor.com	swtor.netsyxlgame.comtake2games.com
@@ -6562,7 +6594,7 @@ ztgame.com
 osu.ppy.sh%!prd-priconne-redive.akamaized.net#prodforza.blob.core.windows.netpubg1.battleye.comB>roblox-load-generator-configuration.s3.us-east-2.amazonaws.com$ roblox-poc.global.ssl.fastly.netrobloxcorp.s.llnwi.net sentry.ppy.sh
 	telemetryspectator.ppy.shsupercell.helpshift.comsupercell.zendesk.com,(ubisoft-orbit-savegames.s3.amazonaws.com,(ubisoft-uplay-savegames.s3.amazonaws.com'#ubisoft.siteintercept.qualtrics.comubistatic1-a.akamaihd.netubistatic10-a.akamaihd.netubistatic11-a.akamaihd.netubistatic12-a.akamaihd.netubistatic13-a.akamaihd.netubistatic14-a.akamaihd.netubistatic15-a.akamaihd.netubistatic16-a.akamaihd.netubistatic17-a.akamaihd.netubistatic18-a.akamaihd.netubistatic19-a.akamaihd.netubistatic2-a.akamaihd.netubistatic20-a.akamaihd.netubistatic21-a.akamaihd.netubistatic22-a.akamaihd.netubistatic23-a.akamaihd.netubistatic24-a.akamaihd.netubistatic3-a.akamaihd.netubistatic4-a.akamaihd.netubistatic5-a.akamaihd.netubistatic6-a.akamaihd.netubistatic7-a.akamaihd.netubistatic8-a.akamaihd.netubistatic9-a.akamaihd.net*&videos-rockstargames-com.akamaized.net3/wb-agora-hydra-file-storage-k1.s3.amazonaws.com'^.+-mihayo\.akamaized\.net$
 cn
-ôî
+¨î
 CATEGORY-GAMES-!CN100classicbooks.com
 2k.com2kcoretech.online2kct.onl2kgames.com2ksports.com2kweb.online3lateral.com
 573.jpa4e8s8k3.map2.ssl.hwcdn.netac-pocketcamp.comacesofthunder.netactivematter.gameactivision.comactivisionblizzard.comactivisionblizzardmedia.comamdgaming.com
@@ -6622,7 +6654,7 @@ roblox.org	roblox.ph	roblox.pt	roblox.sk	roblox.tv	robl
 rsg.scrstatic.netruinedking.com
 s.teamseagroup.comseaofsolitude.comseeurlpcl.comsekai.colorfulpalette.orgsekirothegame.comshadowcomplex.comsierragames.com
 sih-db.comsih.appsilicagame.comsimcity-buildit.comsimcity.com
-skate2.comsketchfab.comskinswap.comskylanders.comsledgehammergames.comsnk-corp.co.jpsnk-corp.infosnkesports.comsnkplaymore.infosolidstate.com sonyentertainmentnetwork.comspearhead.krspeedhunters.comspeedrun.comspigotmc.orgsplatoon2tournament.com	spore.comspyjinx.comspyrothedragon.comsquadbusters.comssx3.comst.dl.bscstorage.netst.dl.eccdnx.comst.dl.pinyuncloud.comstar-conflict.comstarcraft.comstarcraft2.comstarfox.comstargazer-games.comstarwarsbattlefront.comstarwarsbattlefront2.comstarwarsfallenorder.comstarwarsjedifallenorder.comstarwarstheoldrepublic.comsteam-api.comsteam-chat.comsteam.apac.qtlglb.comsteam.cdn.on.netsteam.cdn.orcon.net.nzsteam.cdn.slingshot.co.nzsteam.cdn.webra.rusteam.eca.qtlglb.comsteam.naeu.qtlglb.comsteam.ru.qtlglb.comsteam.tvsteamchina.com*&steamcloudsweden.blob.core.windows.netsteamcommunity.comsteamcontent.comsteamdb.infosteamdeck.comsteamgames.comsteaminventoryhelper.comsteampeek.husteampowered.comsteampowered.com.8686c.comsteamserver.netsteamstatic.com.8686c.comsteamunlocked.netsteamusercontent.comstellasora.globalstellasora.jpsupercell.comsupercell.netsupercellcreators.comsupercellgames.comsupercellid.comsupercellstore.comsupermario.comsupermario3dworld.com!supermariobros.com.cn
+skate2.comsketchfab.comskinswap.comskylanders.comsledgehammergames.comsnk-corp.co.jpsnk-corp.infosnkesports.comsnkplaymore.infosolidstate.com sonyentertainmentnetwork.comspearhead.krspeedhunters.comspeedrun.comspigotmc.orgsplatoon2tournament.com	spore.comspyjinx.comspyrothedragon.comsquadbusters.comssx3.comst.dl.bscstorage.netst.dl.eccdnx.comst.dl.pinyuncloud.comstar-conflict.comstarcraft.comstarcraft2.comstarfox.comstargazer-games.comstarrails.comstarwarsbattlefront.comstarwarsbattlefront2.comstarwarsfallenorder.comstarwarsjedifallenorder.comstarwarstheoldrepublic.comsteam-api.comsteam-chat.comsteam.apac.qtlglb.comsteam.cdn.on.netsteam.cdn.orcon.net.nzsteam.cdn.slingshot.co.nzsteam.cdn.webra.rusteam.eca.qtlglb.comsteam.naeu.qtlglb.comsteam.ru.qtlglb.comsteam.tvsteamchina.com*&steamcloudsweden.blob.core.windows.netsteamcommunity.comsteamcontent.comsteamdb.infosteamdeck.comsteamgames.comsteaminventoryhelper.comsteampeek.husteampowered.comsteampowered.com.8686c.comsteamserver.netsteamstatic.com.8686c.comsteamunlocked.netsteamusercontent.comstellasora.globalstellasora.jpsupercell.comsupercell.netsupercellcreators.comsupercellgames.comsupercellid.comsupercellstore.comsupermario.comsupermario3dworld.com!supermariobros.com.cn
 cnsupermariogalaxy.comsupermariorun.comsuperpapermario.comsupersmashbros.cn
 cn!supersmashbros.com.cn
 cnsupr.clsupremacy.comsupremacy.netswjedifallenorder.com	swjfo.com	swtor.com	swtor.nettake2games.com
@@ -7550,13 +7582,13 @@ qurantv.irradio.irradioiran.irradiojavan.irradiomaaref.i
 tv3.ir
 tv5.ir
 tv7.ir
-ä
+ü
 CATEGORY-MEDIA-RU1917live.red	1prime.ru	72.ruactualidad-rt.comahilesva.infoamic.ruarabicrt.ru	arctic.ruartel.watcharteldoc.comarteldoc.tvasiangooglenetwork.com	azbyka.ru
 b37mrtl.rubaltnews.combaltnews.ltbaranky.combook-catalog.rubook1917.live	de-rt.com	de-rt.orgde-rtnews.comde-rtnews.netdert.online	dert.site	dert.techdrobbox.pro	e1.rueadaily.comeadaily.infoeadaily.neteadaily.org
 eadaily.suekat.ru	es-rt.comesrt.online
 esrt.press	esrt.site
 esrt.space	esrt.techesrt.websiteeurasiadaily.sufreeassange.techfreede.techfreedert.onlinegatewaytorussia.ru	gazeta.rugazetarussa.com.brgreen-box-tv.com	gw2ru.com	inosmi.rujinrieluosi.cnkanzlerdaddy.rukhangar.net
-ktech.teamnoticias-rt.comnotimundo.pressoknovrossiu.rupobeda.pageposledovania.rupravmir.com
+ktech.teammediametrics.runoticias-rt.comnotimundo.pressoknovrossiu.rupobeda.pageposledovania.rupravmir.com
 pravmir.rupravoslavie.rupremiumlive.sitepressria.ruradiosputnik.ru
 rambler.rurbth.com
 ria.ruromanovs100.comrossiyasegodnya.comrt-school.online
@@ -8618,11 +8650,11 @@ zts.com.cn
 ô
 CATEGORY-SHOPPING-IRdigi-kala.comdigikala.comdigikalabusiness.comdigikalajet.comdigistyle.comdivar.clouddivar.irdivarcdn.com	emalls.iresam.ir
 janebi.com	janebi.irsheypoor.com	torob.com	zanbil.ir
-Òf
+≥g
 CATEGORY-SOCIAL-MEDIA-!CN9ineverse.comaboutfacebook.com accessfacebookfromschool.comacebooik.comacebook.com!achat-followers-instagram.com#acheter-followers-instagram.com$ acheterdesfollowersinstagram.com!acheterfollowersinstagram.comads-twitter.com
 ads
 adv.vk.com
-adsadvancediddetection.com#analytics.facebook.com
+adsadvancediddetection.com	alive.bar#analytics.facebook.com
 adsanalytics.vk.com
 adsapiok.ruaskfacebook.netaskfacebook.org
 atdmt2.comatlasdmt.comatlasonepoint.combizographics.combookstagram.combsky.appbsky.networkbsky.socialbuicha.socialbuyingfacebooklikes.comcareersatfb.comcarstagram.com
@@ -8652,12 +8684,13 @@ mixi.co.jpmixi.jpmixi.netmk.shrimpia.networkmk.yopo.work
 redkix.comshopfacebook.comsportsfacebook.comsportstream.comsubmarin.onlinesupportfacebook.com	sushi.skit.cotarget.vk.ru
 adstellapart.comterragraph.com	tfbnw.netthefacebook.comthefacebook.netthefind.comtheinstagramhack.comthreads.comthreads.nettoplayerserver.com	trpger.ustruthsocial.comtweetdeck.com	twimg.comtwitpic.comtwitter.biztwitter.com
 twitter.jptwitter.map.fastly.nettwittercommunity.comtwitterflightschool.comtwitterinc.comtwitteroauth.comtwitterstat.ustwtrdns.net	twttr.com	twttr.net	twvid.comuserapi.com
-userapi.ruviewpointsfromfacebook.comvine.covk-analytics.ru
+userapi.ruutopia.coolviewpointsfromfacebook.comvine.covk-analytics.ru
 ads	vk-cdn.me
 vk-cdn.netvk-portal.net	vk.cc
 vk.com	vk.designvk.link	vk.me	vk.ruvkcache.comvkcdnservice.comvkcloud-static.ruvkmessenger.appvkmessenger.comvkontakte.comvkontakte.ru	vkpay.app	vkpay.comvkpay.iovkpay.ruvktech-static.ru
 vkuser.netvkuseraudio.comvkuseraudio.netvkuseraudio.ruvkusercdn.ruvkuserlive.comvkuserlive.netvkuserphoto.ruvkuservideo.comvkuservideo.netvkuservideo.ruweb-instagram.netwhyfacebook.comworkplace.comworkplaceusecases.comworldhack.comwww-facebook.comwwwfacebok.comwwwfacebook.comwwwinstagram.comwwwmfacebook.com	x.comzuckerberg.comzuckerberg.netadblogger.vk.com
 adsadblogger.vk.ru
+ads ads-api.twitter.com
 ads
 ads.vk.com
 ads	ads.vk.ru
@@ -8777,7 +8810,7 @@ ixbt.mediaixbt.proixbt.ru	ixbt.shop	ixbt.site
 ixbt.video
 kod.ruovcl.ruoverclock.ruoverclocker.ruoverclockers.ruoverclocking.ruoveri.ru
 seclab.latsecuritylab.ruservernews.ruxn--80aglfyfk.xn--p1aixn--80aglzei.xn--p1aixn--b1agatafrepfl.xn--p1aixn--b1agpaeoen.xn--p1aixn--b1agzk.xn--p1aixn--b1agzk9c.xn--p1ai
-ﬂY
+∑Z
 CATEGORY-TELEMETRY	51.la0adash-c.m.taobao.com
 ads
 	telemetry1adash-c.ut.taobao.com
@@ -8818,10 +8851,14 @@ seclab.latsecuritylab.ruservernews.ruxn--80aglfyfk.xn--p1ai
 ads
 	telemetry,alogus.umeng.com
 ads
+	telemetry3analytics-sg.tiktok.com
+!cn
 	telemetry-analytics.163.com
 ads
 	telemetry7analytics.cloud.unity3d.com
 ads
+	telemetry0analytics.tiktok.com
+!cn
 	telemetry6analytics.vpc.duolingo.com
 ads
 	telemetry4api-secure.amplitude.com
@@ -8847,7 +8884,7 @@ seclab.latsecuritylab.ruservernews.ruxn--80aglfyfk.xn--p1ai
 ads
 	telemetry0appmetrica.yango.com
 ads
-	telemetry(apptracer.ru
+	telemetryappsflyer.comappsflyersdk.com(apptracer.ru
 ads
 	telemetry7assistant-api.amplitude.com
 ads
@@ -8864,15 +8901,11 @@ seclab.latsecuritylab.ruservernews.ruxn--80aglfyfk.xn--p1ai
 ads
 	telemetry,beaconcdn.qq.com
 ads
-	telemetry6browser.events.data.msn.cn
-ads
-	telemetry7browser.events.data.msn.com
-ads
 	telemetry)btrace.qq.com
 ads
 	telemetry(bugly.qq.com
 ads
-	telemetry0c-adash.m.taobao.com
+	telemetrybugsnag.com0c-adash.m.taobao.com
 ads
 	telemetry-cdn.amplitude.com
 ads
@@ -8905,7 +8938,7 @@ seclab.latsecuritylab.ruservernews.ruxn--80aglfyfk.xn--p1ai
 ads
 	telemetry2data.mistat.xiaomi.com
 ads
-	telemetry,dc-conf-o.api.leiniao.com
+	telemetry	datayi.cn,dc-conf-o.api.leiniao.com
 	telemetry,dc-conf-t.api.leiniao.com
 	telemetry'dc-o.api.leiniao.com
 	telemetry'dc-t.api.leiniao.com
@@ -8924,7 +8957,8 @@ seclab.latsecuritylab.ruservernews.ruxn--80aglfyfk.xn--p1ai
 	telemetry+fclog.baidu.com
 ads
 	telemetry
-flurry.com,gs.amplitude.com
+flurry.comfreshmarketer.comgetsentry.comgio.ren
+giocdn.com	growin.cngrowingio.cngrowingio.com,gs.amplitude.com
 ads
 	telemetry/gs.eu.amplitude.com
 ads
@@ -8936,12 +8970,12 @@ flurry.com,gs.amplitude.com
 ads
 	telemetry5h-adashx4yt.ut.taobao.com
 ads
-	telemetry8htrace.wetvinfo.com
+	telemetry
+hotjar.com8htrace.wetvinfo.com
 !cn
 ads
 	telemetry.ifacelog.iqiyi.com
 ads
-	telemetry3 in.applicationinsights.azure.com
 	telemetry6insights-collector.gog.com
 ads
 	telemetry-lab.amplitude.com
@@ -8974,7 +9008,7 @@ flurry.com,gs.amplitude.com
 ads
 	telemetry+lstat.youku.com
 ads
-	telemetry0m-adash.m.taobao.com
+	telemetryluckyorange.com0m-adash.m.taobao.com
 ads
 	telemetry,mbdlog.iqiyi.com
 ads
@@ -8997,7 +9031,7 @@ mmstat.com
 ads
 	telemetry-monitor.uu.qq.com
 ads
-	telemetry)mtrace.qq.com
+	telemetrymouseflow.com)mtrace.qq.com
 ads
 	telemetry+p-log.ykimg.com
 ads
@@ -9030,11 +9064,17 @@ mmstat.com
 ads
 	telemetry/sbeacon.sina.com.cn
 ads
-	telemetry+sentry.d.mi.com
+	telemetrysegment.com
+ads
+segment.io
+adssegmenthub.com
+adssegmentify.com
+adssentry-cdn.com+sentry.d.mi.com
 ads
 	telemetry/sentry.d.xiaomi.net
 ads
-	telemetry0sentry.music.163.com
+	telemetry
+sentry.dev	sentry.io0sentry.music.163.com
 ads
 	telemetry shuqistat.com
 	telemetry(slog.sina.cn
@@ -9102,12 +9142,8 @@ mmstat.com
 ads
 	telemetry8browser-intake-datadoghq.com
 ads
-	telemetryB/copilot-telemetry-service.githubusercontent.com
-	telemetry:'copilot-telemetry.githubusercontent.com
 	telemetry?$crashlyticsreports-pa.googleapis.com
 cn
-	telemetry3 dc.applicationinsights.azure.com
-	telemetry/dc.services.visualstudio.com
 	telemetry/disney.my.sentry.io
 ads
 	telemetry:error-tracking.megamarket.tech
@@ -9118,7 +9154,6 @@ mmstat.com
 	telemetry1firebaselogging.googleapis.com
 	telemetry5"incoming-telemetry.thunderbird.net
 	telemetry1incoming.telemetry.mozilla.org
-	telemetry5"live.applicationinsights.azure.com
 	telemetry/log-sdk.gifshow.com
 ads
 	telemetry.log.strm.yandex.ru
@@ -9153,7 +9188,6 @@ mmstat.com
 ads
 	telemetry>"o4504926511693824.ingest.sentry.io
 ads
-	telemetry/rt.services.visualstudio.com
 	telemetry8rtlog3-applog-hl.fqnovel.com
 ads
 	telemetry5rtlog3-applog.fqnovel.com
@@ -9205,6 +9239,8 @@ mmstat.com
 ads
 	telemetry/stats.vk-portal.net
 ads
+	telemetry&stats.wordpress.com
+	telemetrystats.wp.com
 	telemetry8tracing-http.megamarket.tech
 ads
 	telemetry1update.crashlytics.com
@@ -9511,7 +9547,7 @@ cmbuat.com	cmburl.cn cmbwinglungbank.com
 !cncmf.bizcmf.ltdcmfchina.com
 cmfunds.cn
 joying.comtest-cignacmb.com
-…á
+Åã
 CN	00cdn.com0123456789.com0379home.com
 055110.com	05sun.com0759job.com
 100.me	10010.com	100bt.com100offer.com
@@ -9747,7 +9783,7 @@ alipan.com
 alipay.comalipaydns.comalipaylog.comalipayobjects.comalipayplus.comaliplus.comaliresearch.comalisoft.comalisports.comalitianji.comalitrip.comalittle-tea.comalitui.weibo.com
 adsaliunicorn.comalivecdn.com
 aliway.comaliwork.com	aliwx.netalixiaomi.comaliyun-inc.comaliyun-iot-share.com
-aliyun.comaliyuncdn.comaliyuncdn.netaliyundrive.cloudaliyundrive.comaliyundrive.netaliyunfile.comaliyunidaas.comaliyunpds.comalizhaopin.comallawnfs.comallawno.comallawnofs.comallawntech.comallday.workallhistory.comalloyteam.comallwinnertech.com
+aliyun.comaliyuncdn.comaliyuncdn.netaliyundrive.cloudaliyundrive.comaliyundrive.netaliyunfile.comaliyunidaas.comaliyunpds.comalizhaopin.comallawnfs.comallawno.comallawnofs.comallawntech.comallday.workallhistory.comalloyteam.comallsaints.groupallsaints.siteallsaints.tvallsaintsm.comallsaintsmusic.comallwinnertech.com
 allyes.com*alog.umeng.com
 ads
 	telemetry/alog.umengcloud.com
@@ -9793,7 +9829,8 @@ appinn.comappjiagu.comapple.www.letv.com
 asczwa.comasczxcefsv.com"asfiovnxocqpcry.com.cn
 cn	askci.comaskdiandian.com
 asklib.comasklink.com
-asktug.com#aspect-upush.umeng.com
+asktug.com
+asofme.comasofone.comasofone.xyz#aspect-upush.umeng.com
 adsassp.sohu.com
 adsastral-vector.comatanx.alicdn.com
 adsatanx2.alicdn.com
@@ -9815,12 +9852,12 @@ b2byao.com	b3log.orgb3logfile.comb612kaji.comba-hospital.
 ads
 	telemetry	badou.com
 baicaf.combaichuan-ai.com$baichuan-sdk.alicdn.com
-adsbaicizhan.combaicizhan.org	baidubaidu-cdn.combaidu-cdn.net	baidu.combaiduapp.combaidubce.combaidubcr.combaiducontent.combaidufree.combaidupan.combaidupcs.combaidustatic.combaiduyuncdn.combaiduyuncdn.net
+adsbaicizhan.combaicizhan.org	baidubaidu-cdn.combaidu-cdn.net	baidu.combaiduapp.combaidubce.combaidubcr.combaiducontent.combaidufree.combaidupan.combaidupcs.combaidustatic.combaiduyijian.combaiduyuncdn.combaiduyuncdn.net
 baifae.com#baifen.music.baidu.com
 adsbaifendian.combaifubao.com	baihe.combaijiayun.com	baike.combaikemy.combaikevod.combaimiao.techbaimiaoapp.combaishan.combaishancloud.combaishinetwork.combaitiao.combaixing.combaixing.netbaiyishequ.combaltamatica.combaltamatica.netbamenzhushou.combangcle.combangongziyuan.combank-of-china.combankcomm.combankofchina.combanmaaike.combanxiaoer.combanxiaoer.netbanyuetan.orgbaofeng.combaofeng.netbaomitu.combaoxianshichang.combaoxuexiedu.com
 baozou.combaozoumanhua.com$base.api.my7v.com
 	telemetrybaseopendev.combatchat.combattlecare.net	baydn.combayescom.com	bazai.combbbcdns.com	bblmw.combce-cdn.combce-cdn.net
-bcebos.combcelive.combcfmglobal.com	bcvbw.com
+bcebos.combcehost.combcelive.combcfmglobal.com	bcvbw.com
 bczcdn.combdactivity.com	bdcat.top
 bdcglb.combdcgslb.com
 bdcgtm.combdcloudapi.com
@@ -9881,7 +9918,8 @@ ccbcos.comccbfund.comccbfutures.comccbleasing.com	ccbxt.c
 cctalk.com
 cctime.comcctv.com
 cctv4g.comcctvpic.comccw.sitecczq.comcczq.net	cd120.com
-cd120.infocdkeynogap.com	cdn20.com	cdn30.orgcdnbuild.comcdnbuild.net	cdncl.net
+cd120.info
+cddyjy.comcdkeynogap.com	cdn20.com	cdn30.orgcdnbuild.comcdnbuild.net	cdncl.net
 cdndm5.comcdndns1.comcdndns2.com	cdndo.comcdndoctor.com
 cdngot.comcdngslb.comcdnhwc1.comcdnhwc10.comcdnhwc2.comcdnhwc3.comcdnhwc4.comcdnhwc5.comcdnhwc6.comcdnhwc7.comcdnhwc8.comcdnhwc9.comcdnhwcajk17.comcdnhwcatq08.comcdnhwcbni108.comcdnhwcbqs106.comcdnhwcbzj102.comcdnhwcchh18.comcdnhwccmz121.comcdnhwcead111.comcdnhwcedi10.comcdnhwcedt124.comcdnhwcggk22.comcdnhwcgnc118.comcdnhwcgqa21.comcdnhwchcg02.comcdnhwcibv122.comcdnhwcick110.comcdnhwcjlg112.comcdnhwcjog12.comcdnhwcjsb120.comcdnhwckfz116.comcdnhwckon103.comcdnhwcljk104.comcdnhwcllh11.comcdnhwclxu105.comcdnhwclxw05.comcdnhwcoem01.comcdnhwcohm19.comcdnhwcoph123.comcdnhwcprh113.comcdnhwcpsd13.comcdnhwcqgw115.comcdnhwcqir15.comcdnhwcqve117.comcdnhwcqwg14.comcdnhwctnm107.comcdnhwctxz24.comcdnhwcuim119.comcdnhwcupf06.comcdnhwcurq03.comcdnhwcvix16.comcdnhwcxcy07.comcdnhwczba04.comcdnhwczjt20.comcdnhwczks109.comcdnhwczmn114.comcdnhwczth23.comcdnhwcztu09.comcdnhwczxh101.comcdnmama.com	cdnmg.com
 cdntip.comcdntips.comcdntips.net	cdrcb.comcdrcbank.comcdut.top	ceair.comcebbank.comceblease.com	cecdc.comcecport.comcelersyn.comcentanet.comcenturyenglish.comcerambath.orgcf-china.info
@@ -9899,7 +9937,7 @@ cftest6.cn
 cncftest7.com
 cncftest8.com
 cncftsupport.comcfund108.comcfzq.com	cg3da.com
-cgames.comcgws.comcgyouxi.com
+cgames.com	cgsan.comcgws.comcgyouxi.com
 ch.comchachaba.comchaindd.comchainedbox.comchainnode.comchanganfunds.comchangba.comchangdunovel.comchangxie.comchangyan.comchangyou.comchanpay.comchaojituzi.netchaonei.comchaoxing.ccchaoxing.comchaoxingv.comchashebao.comchaspark.comchat.topchatdrama.netchatqidian.netchatterflycdn.comchatwrite.netchatxiaoxiang.comchaz.funchazhengla.comchazidian.comchaziyu.com
 che168.com	cheaa.comcheckzeit.comcheetahfun.comchememall.com	cheng.xinchenshipin.comchesicc.comchesicc.netchessease.netcheyisou.comchina-chair.comchina-nengyuan.comchina-sss.comchina-tower.com	china.comchinaaet.comchinaamc.comchinabdh.comchinabooktrading.comchinabyte.comchinacache.comchinacache.netchinachugui.comchinacow.comchinadongchu.comchinadsl.netchinaexpressair.comchinafix.comchinafph.comchinahpsy.comchinahr.comchinahtz.comchinakaoyan.comchinalawedu.comchinalions.comchinalive.comchinamcloud.comchinamobile.comchinamobiledevice.comchinamobileltd.comchinanetcenter.comchinanews.comchinaott.comchinapay.comchinapost-life.comchinapp.comchinapp.netchinapubmed.netchinaqw.comchinaso.comchinasspp.comchinatelecom-h.comchinatranslation.netchinaums.comchinaunicom.comchinaunionpay.comchinaunionpay.netchinaunix.netchinauos.comchinaweiyu.comchinawutong.comchinaxiv.org
 chinaz.com
@@ -9939,7 +9977,7 @@ cldisk.comcleargrass.com	clewm.net
 cmbimg.com
 cmbuat.comcmcm.comcmcmcdn.comcmdcxls.comcmf.bizcmf.ltdcmfchina.com
 cmgadx.comcmicapm.comcmpassport.com	cmpay.com
-cmread.comcncn-beijing.aliyuncs.comcn-chengdu.aliyuncs.comcn-guangzhou.aliyuncs.comcn-hangzhou.aliyuncs.comcn-shanghai.aliyuncs.comcn.pool.ntp.org
+cmread.comcncn-beijing.aliyuncs.com cn-beijing.maas.aliyuncs.comcn-chengdu.aliyuncs.comcn-guangzhou.aliyuncs.comcn-hangzhou.aliyuncs.comcn-shanghai.aliyuncs.comcn.pool.ntp.org
 cncnanzhi.comcnb.cool	cnb.space
 cnbksy.comcnblogs.comcnblogs.vipcncn.comcncqcloud.com
 cnepub.com	cnfol.comcnfolimg.comcnhbstock.comcnhubei.comcnitblog.comcnki.net	cnlaw.net,cnlogs.umeng.com
@@ -9997,13 +10035,13 @@ cubead.comcupid.iqiyi.com
 adscvte.com	cwxzx.com
 cxbiji.comcxmt.com
 cy.com
-cyagen.com	cybtc.comcyctapp.comcydiabc.topcyol.comcyol.netcyts.comcztv.comcztvcdn.comcztvcloud.comda.hunantv.com
+cyagen.com	cybtc.comcyctapp.comcydiabc.topcyol.comcyol.net	cysuo.comcyts.comcztv.comcztvcdn.comcztvcloud.comda.hunantv.com
 adsda.mgtv.com
 adsdadajiasu.comdadighost.comdaguzhe.comdaheapp.comdaikuan.comdailygn.comdajiabao.com	dajie.comdajieimg.comdalongyun.com	dancf.comdandan818.comdandanvoice.comdangbei.comdangbei.netdangdang.comdanji100.com
 danji6.comdanjuanfunds.comdanniao.com
 dao123.comdaocloud.iodaocloud.vip
 daodoc.com	daogou.ai
-daojia.comdaotudashi.comdaovoice.io8data.mistat.india.xiaomi.com
+daojia.comdaotudashi.comdaovoice.iodashscope.aliyuncs.com8data.mistat.india.xiaomi.com
 ads
 	telemetry7data.mistat.intl.xiaomi.com
 ads
@@ -10061,7 +10099,7 @@ donews.com
 dongao.comdongchedi.comdongchediapp.comdongdianqiu.comdongguantoday.comdongjiao.ccdongjiaoapp.comdongqiudi.comdongting.comdopa.comdoservice.comdot.pubdothantech.comdoticloud.com"dotserver.douyucdn.cn
 ads
 douban.com	douban.fmdoubanio.comdoubao-dev.com
-doubao.comdoubaoapps.comdoubaocdn.comdoubo03.comdoucang.com
+doubao.comdoubao.linkdoubaoapps.comdoubaocdn.comdoubo03.comdoucang.com
 doudou.com
 douguo.com
 douguo.net
@@ -10403,7 +10441,7 @@ kaipai.comkaipanhong.comkaipuyun.comkaipuyun.netkaixin00
 kanbox.com
 kanimg.comkankanews.comkankannews.comkanshangjie.comkantianqi.net
 kanxue.comkanzhun.com	kaola.comkaolacdn.comkaopu001.comkaoshibao.comkcbebank.comkcdnvip.com
-kcttpa.com	kd100.comkdslife.com
+kcttpa.com	kd100.comkdgalaxy.comkdslife.com
 ke.comkeboyunxiao.comkechuang.orgkechuangai.comkeep.comkeepcdn.com	kejet.netkekeniu.com	keniu.comkeruyun.com	kesong.coketangpai.comkexinshe.com	keyoo.comkf5.comkfcbest.com
 kfzimg.com	kgimg.comkidsccshow.comkimi.com
 kimiss.com	kimxz.comkingdee.comkinghomechina.comkingsoft-office-service.comkingsoft.comkiwa-tech.com
@@ -10723,7 +10761,7 @@ qeodns.com
 qeodns.netqgzb.net
 qh-cdn.comqh24.com	qhcdn.com	qhimg.comqhimgs0.comqhimgs1.comqhimgs2.comqhimgs3.comqhimgs4.comqhimgs5.comqhimgs6.com	qhmsg.com	qhres.com
 qhres2.comqhstatic.comqhupdate.com
-adsqiancangwms.comqiangbus.comqianjia.comqianliaowang.comqianlima.comqianlong.comqiantucdn.comqianuni.comqianwen.comqianwenai.comqianxin.comqianxincdn.comqianxuecloud.comqianxueyunke.comqianxun.comqianyierp.comqianzhan.comqiaobutang.comqiaqiafood.comqichacha.comqichamao.com
+adsqiancangwms.comqiangbus.comqianjia.comqianliaowang.comqianlima.comqianlong.comqiantucdn.comqianuni.comqianwen.comqianwenai.comqianwenaiapi.comqianxin.comqianxincdn.comqianxuecloud.comqianxueyunke.comqianxun.comqianyierp.comqianzhan.comqiaobutang.comqiaqiafood.comqichacha.comqichamao.com
 qidian.com
 qie.tvqifeiye.comqifu.com	qifu.tech	qihoo.com	qihoo.netqihucdn.comqijiayoudao.net	qikoo.comqiku.comqikucdn.comqiluyidian.net	qimao.comqingcache.comqingcdn.comqingcloud.comqingdaochina.orgqingdaonews.comqingfuwu.comqingfuwucdn.comqingfuwucdn.netqingjiansoft.comqinglue.comqingping.coqingsongchou.comqingstor.comqingting.fmqingtingai.netqingtingfm.comqingtingtrip.comqingzhouip.com	qiniu.comqiniucdn.comqiniudn.comqiniudns.com
 qiniup.com
@@ -10922,7 +10960,7 @@ tdnsv9.net
 tdnsx1.comtdsdk.cpatrk.net
 adste5.comteachblog.netteambition.comteambition.netteambitionapis.comtebiefuza.cloud	tec73.com
 techo.chattechwalker.comtefscloud.comtefscloud.nettekkenthree.comteleows.comtelunsu.nettenant-zone-dev.comtencdns.nettencent-cloud.comtencent-cloud.nettencent-gcloud.comtencent.comtencent.designtencent.nettencentads.com
-adstencentapps.comtencentbyod.comtencentcdb.comtencentclb.comtencentcloud-aiot.comtencentcloud.comtencentcloudapi.comtencentcloudclub.comtencentcloudcr.comtencentcloudmarket.comtencentcloudns.comtencentcloudsec.comtencentcloudses.comtencentcos.comtencentcs.comtencentdayu.comtencentdb.comtencentdevices.comtencentdigitalassistant.comtencentdms.comtencenteiam.comtencentelasticsearch.comtencentid.comtencentidentity.comtencentmiying.comtencentmusic.comtencentproxy.comtencentrio.comtencentstart.comtencenttid.comtencentwemeet.clubtencentwepark.comtencentyun.comtendbcluster.comtendcloud.com
+adstencentapps.comtencentbyod.comtencentcdb.comtencentclb.comtencentcloud-aiot.comtencentcloud.comtencentcloudapi.comtencentcloudclub.comtencentcloudcr.comtencentcloudmaas.comtencentcloudmarket.comtencentcloudns.comtencentcloudsec.comtencentcloudses.comtencentcos.comtencentcs.comtencentdayu.comtencentdb.comtencentdevices.comtencentdigitalassistant.comtencentdms.comtencenteiam.comtencentelasticsearch.comtencentid.comtencentidentity.comtencentmaas.comtencentmiying.comtencentmusic.comtencentproxy.comtencentrio.comtencentstart.comtencenttid.comtencentwemeet.clubtencentwepark.comtencentyun.comtendbcluster.comtendcloud.com
 tendis.nettengmed.com
 tenpay.comtenpayglobal.comtenxcloud.com
 tesoon.comtest-cignacmb.com!testads.api.my7v.com
@@ -11132,7 +11170,7 @@ yeepay.com
 yeshen.com	yeshj.com	yesky.com	yeyou.comyeyoucdn.comyeyousg.comyfcache.com
 yfcalc.com	yfcdn.netyfcloud.com	yfdts.net	yfp2p.net
 yfscdn.netygduoyi.comyh31.comyhd.comyhgfb-cn-static.comyibanbianji.com	yicai.com	yiche.comyichengwlkj.comyidianliulan.com	yigao.comyigoonet.comyihaodian.comyihaodianimg.comyihedoors.comyihu.comyihuimg.com
-yiigle.comyikaochacha.comyikexue.comyili.comyillionbank.comyingjia360.comyingjiesheng.comyingjiesheng.netyingxiong.comyingyonghui.comyinhang123.netyinxiang.comyinyuetai.comyinzhaowang.comyiqianbao.com
+yiigle.comyikaochacha.comyikexue.comyili.comyillionbank.comyingjia360.comyingjiesheng.comyingjiesheng.netyingxiong.comyingyonghui.comyinhang123.netyinxiang.comyinyuetai.comyinzhaowang.comyiqiaigc.comyiqianbao.com
 yiqifa.com
 yiqifa.org	yisou.comyisu.comyitaifang.com	yiwan.comyiwanzhushou.comyixc.comyixi.tvyiyaojd.comyiyouliao.comyizhibo.comyizhitou.com	yjbys.com yk-ssp.ad.youku.com
 ads ykad-data.youku.com
@@ -11204,7 +11242,7 @@ ziyrta.com
 zjbyte.com
 zjbyte.net	zjcdn.com
 zjfcdn.com
-zjgslb.comzjjslawyer.comzjshulong.com	zjstv.comzjxhedu.comzjzs.net	zjzsa.comzllinks.comzmengzhu.com	zmifi.com
+zjgslb.comzjjslawyer.comzjshulong.com	zjstv.comzjxhedu.comzjxingyun.xinzjzs.net	zjzsa.comzllinks.comzmengzhu.com	zmifi.com
 zmtqsh.comznds.comznnu.com	znztv.com
 zofund.comzongheng.com
 zpb365.com
@@ -11659,11 +11697,11 @@ O
 9
 DOUBAN
 douban.com	douban.fmdoubanio.com
-˜
+à
 DOUBAOapi-building.funbuilding.funbutterfly-static.cnbutterflyai.cncoze-dns-01.comcoze.cn
 coze.email	coze.sitecozeapp.netcozebaas.cncozebuild.comcozecdn.comcozedeploy.com	cozefn.cn
 cozeide.cncozesdk.comcozetest.cncozetest2.cncozetest3.cndbbuilding.fundoubao-dev.com
-doubao.comdoubaoapps.comdoubaocdn.comhi-butterfly.cninstreet.commaoxiangai.commyparallelstory.comobriccloud.comobricclouddw.comoceancloudapi.compicpic-ai.cnpixeldance.com
+doubao.comdoubao.linkdoubaoapps.comdoubaocdn.comhi-butterfly.cninstreet.commaoxiangai.commyparallelstory.comobriccloud.comobricclouddw.comoceancloudapi.compicpic-ai.cnpixeldance.com
 ñ
 DOUYINactivity-wbsj.com
 aihst8.comamemv.cn	amemv.com	amemv.netawemeughun.comawemeuglang.comawemeugsoul.comawemeugwave.combetastar.cnboxdouyin.comcookicut.com
@@ -12216,7 +12254,7 @@ genotek.am
 genotek.es
 genotek.eugenotek.health
 genotek.ru
-çﬂ
+ò‚
 GEOLOCATION-!CN
 01.org02weqj32.com
 04647.club0cgdklr5sfwj.com0emm.com0plkijj.vip
@@ -12343,9 +12381,15 @@ admeld.comadmetrica.ru
 adobedc.cn
 cnadobedc.netadobedemo.comadobedtm.comadobeexchange.comadobeexperienceawards.comadobegov.comadobehiddentreasures.comadobejanus.comadobeku.comadobelanding.comadobelogin.comadobeoobe.comadobeplatinumclub.comadobepress.chadobeprojectm.comadobesc.comadobesign.comadobesigncdn.comadobespark.comadobess.com adobestats.io
 	telemetryadobestock.comadobetag.comadobetarget.comadobetcstrialdvd.comadobetechcomm.comadobetechcommcallback.comadobetechcommdemo.comadobexdplatform.comadorevids.com	adporn.ccadpornu.xyz!ads-api.duolingo.com
+ads(ads-api.tiktok.com
+!cn
 adsads-pixiv.net
+ads'ads-sg.tiktok.com
+!cn
 adsads-twitter.com
 adsads.sber.ru
+ads$ads.tiktok.com
+!cn
 adsads.viqeo.tv
 adsads.yahoo.com
 adsads.yandex.ru
@@ -12452,7 +12496,7 @@ akibank.ruakita-bank.co.jp	akstat.io
 !cnalibabacloud.com
 !cn alibabacloudsso.com
 !cnalicloud.com
-!cnalienware.aealienware.atalienware.bealienware.bizalienware.caalienware.chalienware.co.cralienware.co.ilalienware.co.inalienware.co.nzalienware.co.ukalienware.comalienware.com.aualienware.com.esalienware.com.myalienware.com.sgalienware.czalienware.dealienware.dkalienware.esalienware.eualienware.fralienware.gralienware.hkalienware.iealienware.italienware.jpalienware.kralienware.lvalienware.netalienware.nlalienware.phalienware.plalienware.psalienware.roalienware.sealienware.usalive-project.comaliveipc.comaliveitsm.comaliveprofiler.comalivercm.comaliverewind.comalivertsm.comalivevm.comalivevmax.comalivevue.comaljazeera.comaljazeera.netall-sex-links.comall3dsexpics.comalldrawingshere.com
+!cnalienware.aealienware.atalienware.bealienware.bizalienware.caalienware.chalienware.co.cralienware.co.ilalienware.co.inalienware.co.nzalienware.co.ukalienware.comalienware.com.aualienware.com.esalienware.com.myalienware.com.sgalienware.czalienware.dealienware.dkalienware.esalienware.eualienware.fralienware.gralienware.hkalienware.iealienware.italienware.jpalienware.kralienware.lvalienware.netalienware.nlalienware.phalienware.plalienware.psalienware.roalienware.sealienware.usalive-project.com	alive.baraliveipc.comaliveitsm.comaliveprofiler.comalivercm.comaliverewind.comalivertsm.comalivevm.comalivevmax.comalivevue.comaljazeera.comaljazeera.netall-sex-links.comall3dsexpics.comalldrawingshere.com
 allfet.netallfinegirls.comallhen.onlineallhorsesex.comalliancesages.comallinternal.comallizom.netallizom.orgalljapanesepass.comallkeyshop.comallmomsex.comallover30.comallpasswords.comallporncomic.comallpornsites.netallpornsitespass.comallspyclips.comallswingersclubs.orgallthefallen.moealmalinux.orgalohatube.comalotporn.comalphabet.asiaalphabet.atalphabet.bealphabet.bizalphabet.chalphabet.co.hualphabet.co.ukalphabet.co.zaalphabet.comalphabet.com.cn
 cnalphabet.com.esalphabet.com.lvalphabet.com.mxalphabet.com.plalphabet.com.ptalphabet.czalphabet.dealphabet.esalphabet.eualphabet.fralphabet.infoalphabet.jpalphabet.ltalphabet.lualphabet.lvalphabet.mxalphabet.net.cn
 cnalphabet.noalphabet.org.ukalphabet.plalphabet.ptalphabet.ukalphabet.usalphabetfinance.netalphaporno.comalphassl.com
@@ -12503,12 +12547,14 @@ amiibo.comamlg.ioamnezia.orgamodoll.comamourangels.com
 adsanacams.comanaconda.cloudanaconda.comanaconda.org
 anal-f.netanal-pantyhose.com	anal.casa
 anal.mediaanalamateursex.comanalcamshow.comanaldin.comanalfuckvideo.comanalhomeporn.comanallivecams.comanalpornhouse.comanalpornonly.comanalpornosex.comanalqts.comanalsaga.comanalscreen.comanaltime.organalvids.com%analytics-alv.google.com
-ads7analytics.cloud.unity3d.com
+ads3analytics-sg.tiktok.com
+!cn
+	telemetry7analytics.cloud.unity3d.com
 ads
 	telemetry#analytics.facebook.com
-ads*analytics.tiktok.com
-!cn
-adsanalytics.vk.com
+ads0analytics.tiktok.com
+!cn
+	telemetryanalytics.vk.com
 ads6analytics.vpc.duolingo.com
 ads
 	telemetryanalytictech.comanandtech.com
@@ -12621,7 +12667,9 @@ awswaf.com
 awwcn.buzz	awwcn.xyz
 awxcdn.comaxbdoll.com.twaxept.io	axios.comayabank.comayshdade.infoayshdee.xyzayudanintendo.comazadiradio.comazadliq.orgazathabar.comazatliq.orgazattyk.orgazattyq.orgazatutyun.amazbukainterneta.ru
 aziani.com
-aznude.com
+aznude.com
+azurecr.cn
+cn
 azurecr.io	b-cdn.netb-eroland.netb-ok.africa	b-ok.asiab-ok.ccb-ok.globalb-ok.orgb2c-digest.ru
 b37mrtl.ru
 b3boos.com	b6b33.com
@@ -13977,7 +14025,7 @@ mytopf.commytrannycams.com
 mytrk.linkmytvsuper.commyvisaluxuryhotels.commyvodafone.com.aumyvodafone.com.wsmywaytopay.infomywaytopay.net	mywife.ccmywifecuckold.commyxvids.commyxxgirl.commyyoungmomisnude.commyyoungwifeisnude.commzed.com
 mzl.lamzstatic.comn0vadesktop.comn26.comn3ro.loln3ro.netn3ro.wtfna-att-idns.netnaaktevrouwenporno.com
 nab.com.aunabtravellercard.com.aunaiadsystems.comnaihenda.shopnaihendauou.lolnaijauncut.comnailedhard.comnaizitv.topnakadashi.tonaked-asian-porn.comnaked-girls.me	naked.comnakedamateurmilf.comnakedasiansex.comnakedgirlpic.comnakedgirls.biznakedmodelsxxx.comnakednews.com
-namemc.comnamethatporn.comnamethatpornad.comnan-net.comnantobank.co.jpnaoconto.comnapiszex.comnarod.runarumiya.xii.jpnastranincad.comnastrannx.comnastrantraining.comnastranworldwide.comnasty.singlesnastyvids.comnataliefiore.comnatgeokidsbooks.co.uknatgeomaps.comnationalclearingcentre.runationalgeographic.com"nationalgeographicpartners.comnativeincolour.com.aunaturalvoices.com
+namemc.comnamethatporn.comnamethatpornad.comnan-net.comnano.orgnantobank.co.jpnaoconto.comnapiszex.comnarod.runarumiya.xii.jpnastranincad.comnastrannx.comnastrantraining.comnastranworldwide.comnasty.singlesnastyvids.comnataliefiore.comnatgeokidsbooks.co.uknatgeomaps.comnationalclearingcentre.runationalgeographic.com"nationalgeographicpartners.comnativeincolour.com.aunaturalvoices.com
 nature.comnaturemag.orgnaughty.comnaughtyamerica.comnaughtyblog.orgnaughtyfootjobs.comnaughtygamesource.comnaughtyhentai.biznaughtymachinima.comnaughtymag.comnaughtysophie.comnaughtytugs.comnaughtywomenpics.com	naver.comnaver.jpnaver.me	naver.netnaverads.comnavercloudcorp.comnavercorp.comnaverfincorp.comnaverlabs.comnaverncp.comnavisworks.comnavisworks.net
 naydex.net
 nbabot.net
@@ -14362,7 +14410,7 @@ redhat.orgredhdtube.xxx	redino.twredis.ioredislabs.com
 redkix.comredlightcenter.comredmatureporn.comredotpay.comredporn.xxxredporno.czredpornpictures.comredsexhub.comredteenporn.comredtub3xxx.comredtube.blogredtube.comredtube.com.brredtube9.comredtubepremium.comredwap-xxx.com	redwap.me
 redwap.pro	redxxx.ccredxxxvideo.tvredzonechannel.com
 ree007.xyzrefah-bank.ir	reg.cloudreg.com
-reg.ruregex101.comregiongold.comregisterhulu.comregisteridm.comreiporno.comrelap.mail.ru
+reg.ruregex101.comregiongold.comregisterhulu.comregisteridm.comregprivate.rureiporno.comrelap.mail.ru
 adsrelateiq.comremirepo.net	remna.devremna.strencapbank.rurenchead.comrencredit.rurenderingtoolkit.orgrenderos.comreneerossvideos.comrenminbao.comrenovacionxboxlive.com
 renshu.comrentaride.comrentaride.derenzhe.cloud
 repe21.com
@@ -14565,7 +14613,7 @@ sssjav.com
 sssuo1.xyzsstatic.netssttest.netssx3.com
 st.comst.dl.bscstorage.netst.dl.eccdnx.comst.dl.pinyuncloud.comstackage.orgstackapps.comstackauth.comstackexchange.comstackmod.blogstackoverflow.blogstackoverflow.costackoverflow.comstackoverflow.emailstackoverflow.helpstackoverflow.netstackoverflowbusiness.comstackoverflowcareers.comstackoverflowjobs.comstackoverflowsolutions.comstackoverflowteams.comstackpath.comstackpath.devstacksnippets.netstacyvandenbergboobs.com
 stadia.devstandardchartered.comstandardsuniversity.orgstar-brasil.comstar-conflict.comstar-latam.comstarbucks-stars.comstarbucks.adstarbucks.atstarbucks.bestarbucks.bgstarbucks.castarbucks.chstarbucks.co.idstarbucks.co.jpstarbucks.co.nzstarbucks.co.thstarbucks.co.ukstarbucks.co.zastarbucks.comstarbucks.com.arstarbucks.com.bnstarbucks.com.cn
-cnstarbucks.com.costarbucks.com.cystarbucks.com.grstarbucks.com.hkstarbucks.com.khstarbucks.com.kzstarbucks.com.mxstarbucks.com.mystarbucks.com.pestarbucks.com.sgstarbucks.com.trstarbucks.com.uystarbucks.destarbucks.dkstarbucks.esstarbucks.frstarbucks.hustarbucks.iestarbucks.instarbucks.itstarbucks.nlstarbucks.nostarbucks.phstarbucks.plstarbucks.ptstarbucks.rsstarbucks.rustarbucks.sestarbucks.ttstarbucks.vnstarbucksathome.comstarbucksavie.castarbuckscard.phstarbuckscardb2b.comstarbuckscoffee.czstarbuckscoffeegear.com starbuckscoffeegearstore.comstarbucksforlife.castarbucksforlife.comstarbuckspoq.comstarbucksreserve.comstarbucksrewardsstarland.ca starbucksrewardsstarland.comstarbucksromania.rostarbucksrtd.comstarbucksslovakia.skstarbuckssummergame.castarbuckssummergame.comstarcraft.comstarcraft2.comstarfieldtech.comstarfox.comstargazer-games.comstark-verlag.chstarlink.comstarott.comstarp2p.comstarplus.comstarship-ent.comstarsze.icustart.rustartpage.comstartpath.comstartupjournal.comstartupschool.orgstarwars.comstarwarsbattlefront.comstarwarsbattlefront2.comstarwarsfallenorder.com#starwarsgalacticstarcruiser.comstarwarsjedifallenorder.comstarwarskids.comstarwarstheoldrepublic.com
+cnstarbucks.com.costarbucks.com.cystarbucks.com.grstarbucks.com.hkstarbucks.com.khstarbucks.com.kzstarbucks.com.mxstarbucks.com.mystarbucks.com.pestarbucks.com.sgstarbucks.com.trstarbucks.com.uystarbucks.destarbucks.dkstarbucks.esstarbucks.frstarbucks.hustarbucks.iestarbucks.instarbucks.itstarbucks.nlstarbucks.nostarbucks.phstarbucks.plstarbucks.ptstarbucks.rsstarbucks.rustarbucks.sestarbucks.ttstarbucks.vnstarbucksathome.comstarbucksavie.castarbuckscard.phstarbuckscardb2b.comstarbuckscoffee.czstarbuckscoffeegear.com starbuckscoffeegearstore.comstarbucksforlife.castarbucksforlife.comstarbuckspoq.comstarbucksreserve.comstarbucksrewardsstarland.ca starbucksrewardsstarland.comstarbucksromania.rostarbucksrtd.comstarbucksslovakia.skstarbuckssummergame.castarbuckssummergame.comstarcraft.comstarcraft2.comstarfieldtech.comstarfox.comstargazer-games.comstark-verlag.chstarlink.comstarott.comstarp2p.comstarplus.comstarrails.comstarship-ent.comstarsze.icustart.rustartpage.comstartpath.comstartupjournal.comstartupschool.orgstarwars.comstarwarsbattlefront.comstarwarsbattlefront2.comstarwarsfallenorder.com#starwarsgalacticstarcruiser.comstarwarsjedifallenorder.comstarwarskids.comstarwarstheoldrepublic.com
 stash.wikistash.wsstateofthemap.comstateofthemap.orgstatic-cisco.comstatic-nike.comstatic-storage.netstatic-verizon.com
 static.funstatic9.net.austaticflickr.comstaticmy.comstats.microsoft.comstatsmakemecry.comstatuspage.io
 staxus.comstc-server.comstcroixmosquito.comstcroixmosquitoproject.comstealthex.iosteam-api.comsteam-chat.comsteam.apac.qtlglb.comsteam.cdn.on.netsteam.cdn.orcon.net.nzsteam.cdn.slingshot.co.nzsteam.cdn.webra.rusteam.eca.qtlglb.comsteam.naeu.qtlglb.comsteam.ru.qtlglb.comsteam.tvsteamchina.com*&steamcloudsweden.blob.core.windows.netsteamcommunity.comsteamcontent.comsteamdb.infosteamdeck.comsteamgames.comsteaminventoryhelper.comsteamofporn.comsteampeek.husteampowered.comsteampowered.com.8686c.comsteampp.net
@@ -14759,7 +14807,7 @@ urchin.com
 adsurduvoa.comurhtbooks.comurlgalleries.neturukawa.com	usaco.orgusatoday.comusatodaynetworkservice.comuselessjunk.com
 usenix.orguseplannr.comuserapi.com
 userapi.ruusercentrics.euusercontent.devuserdrive.orgusersdrive.comusertrust.com	usj.co.jpusocial.prousvimosquito.comusvimosquitoproject.com
-utdstc.com	uug22.com	uug23.com	uug25.com	uug26.com	uug27.com	uuk28.com
+utdstc.comutopia.cool	uug22.com	uug23.com	uug25.com	uug26.com	uug27.com	uuk28.com
 uum.com.cn
 cn	uun78.com	uun79.com	uun82.com	uun83.com	uun85.com	uun86.com	uun87.com	uun89.com	uun92.com	uun93.com	uun95.com	uun96.com	uun97.com	uun98.com	uun99.com	uup76.comuusexdoll.comuusextoy.com	uux68.com
 uverse.comuweb.ruuwn.com
@@ -15141,7 +15189,8 @@ zzycdz.com1l-hit.mail.ru
 ads'adeventtracker.spotify.com
 adsadfstat.yandex.ru
 adsadmob-cn.com
-cnadobeereg.com$ads-gate.wildberries.ru
+cnadobeereg.com ads-api.twitter.com
+ads$ads-gate.wildberries.ru
 ads ads-img.mozilla.org
 ads'ads-integration.rustore.ru
 ads%ads-media.wildberries.ru
@@ -15610,6 +15659,8 @@ rss.owo.nzrss.wudifeixue.comrsshub.asailor.orgrsshub.email-onc
 ads
 	telemetry/stats.vk-portal.net
 ads
+	telemetry&stats.wordpress.com
+	telemetrystats.wp.com
 	telemetry#status.alibabacloud.com
 cnstdtime.gov.hkEAstraitsx-826709081262441084-b790f87a2ae6fd417434295.freshchat.com+streamingaudio.itunes.apple.com
 cnsu.itunes.apple.com
@@ -15654,7 +15705,7 @@ rss.owo.nzrss.wudifeixue.comrsshub.asailor.orgrsshub.email-onc
 cnyangzhi.app($zftksc.cdn-settings.appsflyersdk.com$ zftksc.launches.appsflyersdk.com(^|\.)13mei[5-7]\.buzz$(^|\.)18j[efg]\.life$!(^|\.)18jmttios[0-9]{2}\.com$(^|\.)18tv[1-5]\.com$(^|\.)1[0-9]{2}\.one$1-(^|\.)2024(3[0-9]|4[0-9]|6[0-9]|7[0-9])\.xyz$(^|\.)3[0-9]{2}\.icu$(^|\.)3[0-9]{2}\.one$ (^|\.)69bag[0-1][1-9]?\.com$ (^|\.)783([a-z][a-z]?)?\.tv$"(^|\.)7mm0([0-1][0-9]?)?\.com$(^|\.)8dgo[1-57-9]\.com$'#(^|\.)91cg([1-9]|[0-9][1-9])?\.com$(^|\.)91p[0-9][0-9]?\.com$(^|\.)91porn[0-9]?\.store$(^|\.)91porn[0-9]{3}\.me$(^|\.)91porn[fvxy]\.com$D@(^|\.)91porn\.(best|com|cool|fun|group|party|plus|site|tw|work)$(^|\.)91porna[1-7]?\.com$(^|\.)91sew1[1-6]\.buzz$(^|\.)91wang[1-9]\.com$(^|\.)989[a-z]?\.tv$(^|\.)99pp[1-9][0-9]\.com$(^|\.)9cha[0-9]{2}\.cc$(^|\.)[1-5]gaoap\.com$!(^|\.)[1-9]+aipai\.(com|net)$!(^|\.)[1-9]+zipai\.(com|net)$(^|\.)[1-9]00caocao\.com$(^|\.)[3-9]0000sao\.com$-)(^|\.)[a-z]?fulibl\.(cc|com|org|net|xyz)$$ (^|\.)[a-z][1-9][0-9][a-z]\.com$:6(^|\.)aipa(111|222|333|444|555|666|777|888|999)\.life$"(^|\.)aisejushi(2|3|5|6)\.com$(^|\.)aiwei[1-9]{2}\.buzz$62(^|\.)apiproxy-device-prod-nlb-.+\.amazonaws\.com$73(^|\.)apiproxy-website-nlb-prod-.+\.amazonaws\.com$(^|\.)aqdk[0-9]{3}\.com$(^|\.)avcc1[0-9]\.com$!(^|\.)avstar0[1-9]\.(com|me)$(^|\.)awjd[1-9]?\.tv$(^|\.)awwcn[1-9]?\.top$(^|\.)banyinjia[0-9]?\.com$(^|\.)bhzyk[1-9]?\.xyz$(^|\.)bibeidh1[6-8]\.cc$($(^|\.)bilibili3(0[1-9]|1[0-2])\.xyz$(^|\.)bjini[0-9]{2}\.buzz$(^|\.)byy[0-9][0-9]?\.icu$HD(^|\.)byyum([3589]|2[235689]|3[34]|4[1-9]|5[1-79]|6[0134679])?\.com$#(^|\.)cav1(0[2-9]|1[0-9])\.com$%!(^|\.)cgbb([1-9]|1[0-9]|20)\.com$ (^|\.)chuzs[1-9]{0,2}\.buzz$(^|\.)cosaa[a-z]\.cyou$(^|\.)doufuru[0-9]?\.cc$ (^|\.)doufuru[0-9]{2}?\.xyz$(^|\.)douyintt[0-9]\.me$1-(^|\.)dualstack\.apiproxy-.+\.amazonaws\.com$40(^|\.)dualstack\.ichnaea-web-.+\.amazonaws\.com$(^|\.)fby[1-9]?[0-9]\.icu$(^|\.)fby[1-9]?[0-9]\.one$(^|\.)fi11sm([0-9]+)?\.com$(^|\.)fiftymvapi\..+$(^|\.)flsq[0-9]{2}\.com$!(^|\.)forduck[0-1][0-9]\.com$&"(^|\.)gaogediao\.(com|me|net|org)$$ (^|\.)gossipfuli[0-9]{3,4}\.xyz$(^|\.)guifw3[1-3]\.cc$(^|\.)h5ccav[1-5]\.com$(^|\.)hhmen[1-3]\.xyz$(^|\.)hkfg[1-7]\.xyz$(^|\.)hs[1-9]{2}\.vip$(^|\.)jav777\.(cc|tv|work)$(^|\.)javdb\d+\.com$(^|\.)jb[1-9][0-9]\.lol$"(^|\.)jbk0([0-1][0-9]?)?\.com$(^|\.)jdyy[1-9]?\.me$(^|\.)jiuse[0-9]{1,3}\.com$"(^|\.)jmtt\.(app|live|tv|vip)$(^|\.)jstv[0-9]{2}\.com$(^|\.)kdfl[0-9]{2}\.xyz$$ (^|\.)kimoav([1-9][0-9]?)?\.com$*&(^|\.)kpkuang\.(bond|fun|info|one|us)$(^|\.)ksyp0[1-9]\.com$(^|\.)lianren[1-7]\.cc$(^|\.)llyysp[0-9]{4}\.top$+'(^|\.)loibus(100|101|202|505|606)\.top$ (^|\.)loibus\.(cc|com|link)$%!(^|\.)luchuxue([0-9]{0,5})\.buzz$(^|\.)maa18[0-2][0-9]\.com$(^|\.)madouqu[0-9]{2}\.cc$(^|\.)mdyy[0-1][0-9]\.com$(^|\.)mdyy[0-9][0-9]\.cc$(^|\.)mimi[0-9]{3}\.com$($(^|\.)mimi\.(cfd|lol|onl|sbs|so|vc)$(^|\.)mitao[1-3]\.tv$(^|\.)mmtv[1-5]\.life$40(^|\.)mmwz\.(fun|in|la|me|one|pro|pw|run|tv|ws)$$ (^|\.)momotk([1-9][0-9]?)?\.uno$(^|\.)nnbw[0-2]\.xyz$%!(^|\.)putaozy([1-9][0-9]?)?\.com$(^|\.)qqbs([0-9]{2})?\.vip$(^|\.)qqsp0[1-3]\.com$(^|\.)rbp[1-9][0-9]\.com$(^|\.)rbyh[1-9]\.buzz$*&(^|\.)rule34\.(asia|us|world|xxx|xyz)$(^|\.)sao[1-6]0000\.com$(^|\.)sbyjs2[6-9]\.buzz$(^|\.)sg11[3-9]\.me$(^|\.)shdd[0-9]{2}\.buzz$$ (^|\.)shuangmawei[0-9]{2}\.buzz$(^|\.)smgsp[0-2]?\.buzz$(^|\.)spankwire[1-9]\.com$(^|\.)ssphb[0-9]{2}\.xyz$ (^|\.)supxxx[0-9]{0,2}\.com$(^|\.)sycf[0-9]?\.xyz$(^|\.)syjc1[1-6]\.xyz$'#(^|\.)tianbiav([1-9]|1[0-6])?\.com$(^|\.)tqav[1-9][0-9]\.com$(^|\.)tt[1-2][0-9]\.tv$(^|\.)ttghg[1-9][0-9]\.xyz$%!(^|\.)tttv([1-9][0-9]?|100)\.com$(^|\.)twav[1-9]\.xyz$#(^|\.)twseb([1-9][0-9]?)?\.com$"(^|\.)uu[a-z][1-9][0-9]?\.com$(^|\.)whtdh0[1-3]\.cc$(^|\.)wmm33[0-5]\.com$(^|\.)wyfuli[1-9]\.net$(^|\.)xaa[0-9]?\.one$(^|\.)xaxy[0-9]{2}\.one$(^|\.)xg[0-9]{2}\.vip$(^|\.)xgyy([0-9]{2})?\.vip$!(^|\.)xingdh([0-9]{3})?\.xyz$(^|\.)xlywz[1-9]?\.cc$(^|\.)xomfsp[1-9]?\.buzz$(^|\.)xv[0-9]{4}\.top$ (^|\.)xxxyaom[0-9]{2}\.buzz$(^|\.)yiren[1-9][0-9]\.com$(^|\.)youyuapi\..+$(^|\.)yrrj[1-9]?\.buzz$(^|\.)yygc[0-9]?\.xyz$!(^|\.)zayy([0-9]{0,3})?\.xyz$(^|\.)zh9[0-7]\.net$(^|\.)zy[0-9]{4}\.top$(^|\.)zztt[1-6][0-9]\.com$(^|\.)zzz[1-9][0-9]\.top$0,.+\.awsdns-[0-9][0-9]\.(co\.uk|com|net|org)$8,.+\.awsdns-cn-[0-9][0-9]\.(biz|com|net|top)$
 cn, .+\.awsdns-cn-[0-9][a-e0-9]\.cn$
 cn)%.+\.dkr\.ecr\.[^\.]+\.amazonaws\.com$($^[0-9]+vod-adaptive\.akamaized\.net$=9^chatgpt-async-webps-prod-\S+-\d+\.webpubsub\.azure\.com$^ewcdn[0-9]+\.nowe\.com$HD^github-production-release-asset-[0-9a-zA-Z]{6}\.s3\.amazonaws\.com$ ^hses[1-7]?\.akamaized\.net$
-÷Ú	
+à˜	
 GEOLOCATION-CN0033.cn	00cdn.com0123456789.com0379home.com
 055110.com	05sun.com0759job.com
 100.me	10010.com10010.com.cn10044.cn10086.cn10099.com.cn	100bt.com100offer.com
@@ -15883,7 +15934,7 @@ afeica.comafp.iqiyi.com
 ads
 afzhan.comagconnect.linkagora.io
 agoraio.cnagoralab.coagrantsem.comahcaijing.com	ahcjw.com	ahfda.com	ahitv.comahnews.com.cn	ahwang.cnai-guardrail.comai-guardrail.com.cnai-indeed.comai-kaleidoscope.com	aicdn.comaichaoxing.comaichongzoo.cnaidream.website	aiemy.comaiganggu.comaigc-cloud.comaigefurniture.comaigodlike.com
-aihst8.comaihuishou.comaiketour.com	aiops.com
+aihst8.comaihuishou.comaiketour.com	aiops.com	aipage.cn
 aipage.com	aipai.com
 aiqicha.cnaiqicha.comair-matters.comairchangan.comairchina.cnairchina.comairchina.com.cnairchinacargo.comairchinagroup.comairchinalimited.cnairchinalimited.comairchinalimited.com.cn
 aireads.cnairguilin.comairitilibrary.cn
@@ -15908,7 +15959,7 @@ alipay.comalipay.com.cnalipaydns.comalipaylog.comalipayo
 adsaliunicorn.comalivecdn.com
 aliway.comaliwork.comaliwx.com.cn	aliwx.netalixiaomi.comaliyun-inc.comaliyun-iot-share.com
 aliyun.comaliyuncdn.comaliyuncdn.netaliyundrive.cloudaliyundrive.comaliyundrive.netaliyunfile.comaliyunidaas.comaliyunpds.comalizhaopin.comallawnfs.comallawno.comallawnofs.comallawntech.comallday.work
-allflow.cnallhistory.comalloyteam.comallwinnertech.com
+allflow.cnallhistory.comalloyteam.comallsaints.groupallsaints.siteallsaints.tvallsaintsapp.cnallsaintsm.comallsaintsmusic.comallwinnertech.com
 allyes.com*alog.umeng.com
 ads
 	telemetry/alog.umengcloud.com
@@ -15959,7 +16010,9 @@ asczwa.comasczxcefsv.com"asfiovnxocqpcry.com.cn
 cn	askci.comaskdiandian.com
 asklib.comasklink.com
 asktug.com
-asmlink.cn#aspect-upush.umeng.com
+asmlink.cn	asofme.cn
+asofme.com
+asofone.cnasofone.comasofone.xyz#aspect-upush.umeng.com
 adsassp.sohu.com
 adsastral-vector.comatanx.alicdn.com
 adsatanx2.alicdn.com
@@ -15983,14 +16036,14 @@ b2byao.com	b3log.orgb3logfile.comb612kaji.comba-hospital.
 ads
 	telemetry	badou.com
 baicaf.combaichuan-ai.com$baichuan-sdk.alicdn.com
-adsbaicizhan.combaicizhan.org	baidubaidu-cdn.cnbaidu-cdn.combaidu-cdn.netbaidu.cn	baidu.combaidu.com.cnbaiduapp.combaidubce.combaidubcr.combaiducontent.combaidufree.combaidupan.combaidupcs.combaidustatic.combaiduyuncdn.cnbaiduyuncdn.combaiduyuncdn.net
+adsbaicizhan.combaicizhan.org	baidubaidu-cdn.cnbaidu-cdn.combaidu-cdn.netbaidu.cn	baidu.combaidu.com.cnbaiduapp.combaidubce.combaidubcr.combaiducontent.combaidufree.combaidupan.combaidupcs.combaidustatic.combaiduyijian.combaiduyuncdn.cnbaiduyuncdn.combaiduyuncdn.net
 baifae.com#baifen.music.baidu.com
 adsbaifendian.combaifubao.com	baihe.combaijiayun.com	baike.combaikemy.combaikevod.combaimiao.techbaimiaoapp.combaishan.combaishancdnx.cnbaishancloud.combaishinetwork.combaitiao.combaixing.combaixing.net
 baiying.cnbaiying.com.cnbaiyishequ.combaltamatica.cnbaltamatica.combaltamatica.netbaltamatica.org.cnbambulab.cnbamenzhushou.com	bandao.cnbangcle.combangongziyuan.combank-of-china.combankcomm.cnbankcomm.combankofbeijing.com.cnbankofchina.combanmaaike.combanxiaoer.combanxiaoer.netbanyuetan.orgbaobaoaichi.cnbaofeng.combaofeng.netbaomitu.combaoxianshichang.combaoxuexi.cnbaoxuexiedu.com
 baozou.combaozoumanhua.com$base.api.my7v.com
 	telemetrybaseopendev.combatchat.combattlecare.net	baydn.combayescom.com	bazai.combbbcdns.combbdc.cn	bblmw.combbtnews.com.cnbbtv.cn
 bce-cdn.cnbce-cdn.combce-cdn.net
-bcebos.combcelive.combcfmglobal.com	bcvbw.com
+bcebos.combcehost.combcelive.combcfmglobal.com	bcvbw.com
 bczcdn.combczeducation.cnbdactivity.com	bdcat.top
 bdcglb.combdcgslb.com
 bdcgtm.combdcloudapi.com
@@ -16076,7 +16129,8 @@ cctime.comcctv.cncctv.comcctv.com.cn
 cctv4g.com
 cctvlib.cncctvlib.com.cncctvlibrary.cncctvlibrary.com.cncctvpic.com
 cctvpro.cncctvpro.com.cnccw.sitecczq.comcczq.net	cd120.com
-cd120.infocdkeynogap.com	cdn-go.cn	cdn20.com	cdn30.orgcdnbuild.comcdnbuild.net	cdncl.net
+cd120.info
+cddyjy.comcdkeynogap.com	cdn-go.cn	cdn20.com	cdn30.orgcdnbuild.comcdnbuild.net	cdncl.net
 cdndm5.comcdndns1.comcdndns2.com	cdndo.comcdndoctor.com
 cdngot.comcdngslb.com
 cdnhwc1.cncdnhwc1.comcdnhwc10.cncdnhwc10.com
@@ -16106,7 +16160,7 @@ cftest6.cn
 cncftest7.com
 cncftest8.com
 cncftsupport.comcfund108.comcfzq.com	cg3da.com
-cgames.comcgbchina.com.cncgigc.com.cncgws.comcgyouxi.com
+cgames.comcgbchina.com.cncgigc.com.cn	cgsan.comcgws.comcgyouxi.com
 ch.comchachaba.comchaindd.comchainedbox.comchainnode.comchanganfunds.comchangba.comchangdunovel.comchangxie.comchangyan.comchangyou.comchanpay.comchaojituzi.netchaonei.comchaoxing.ccchaoxing.comchaoxingv.comchashebao.comchaspark.comchat.topchatdrama.cnchatdrama.net
 chatglm.cnchatqidian.cnchatqidian.netchatterfly.cnchatterflycdn.comchattext.cnchatwrite.netchatxiaoxiang.comchatyuewen.cnchaz.funchazhengla.comchazidian.comchaziyu.comchdi.com.cn
 che168.com	cheaa.comcheckzeit.comcheetahfun.comchei.com.cnchelaile.net.cnchememall.com	cheng.xinchengjiaxiangqin.cnchengquan.cnchenshipin.comchery.cn
@@ -16156,7 +16210,7 @@ cmgadx.comcmicapm.com
 cmicrwx.cn
 cmicvip.cncmpassport.com	cmpay.com
 cmread.com
-cmvideo.cncn-beijing.aliyuncs.comcn-chengdu.aliyuncs.comcn-guangzhou.aliyuncs.comcn-hangzhou.aliyuncs.comcn-shanghai.aliyuncs.comcn.pool.ntp.org
+cmvideo.cncn-beijing.aliyuncs.com cn-beijing.maas.aliyuncs.comcn-chengdu.aliyuncs.comcn-guangzhou.aliyuncs.comcn-hangzhou.aliyuncs.comcn-shanghai.aliyuncs.comcn.pool.ntp.org
 cncnanzhi.comcnb.cool	cnb.space
 cnbksy.comcnblogs.comcnblogs.vipcnca.cncncn.com
 cncnimg.cncncqcloud.comcneo.com.cn
@@ -16230,14 +16284,14 @@ cww.net.cn	cwxzx.com
 cxbiji.comcxmt.comcxzx10086.cn
 cy.com
 cyagen.com	cybtc.com
-cyctapp.cncyctapp.comcydiabc.topcyol.comcyol.netcyts.comcytxl.com.cn	cyzone.cncza84.cncztv.comcztvcdn.comcztvcloud.comda.hunantv.com
+cyctapp.cncyctapp.comcydiabc.topcyol.comcyol.net	cysuo.comcyts.comcytxl.com.cn	cyzone.cncza84.cncztv.comcztvcdn.comcztvcloud.comda.hunantv.com
 adsda.mgtv.com
 adsdadajiasu.comdadighost.comdaguzhe.comdahe.cndaheapp.com
 dahebao.cndaikuan.comdailygn.comdajiabao.com	dajie.comdajieimg.comdalongyun.comdamai.cn	dancf.comdandan818.comdandanvoice.comdangbei.comdangbei.netdangdang.comdanji100.com
 danji6.comdanjuanfunds.comdanniao.com
 dao123.comdaocloud.iodaocloud.vip
 daodoc.com	daogou.ai
-daojia.comdaotudashi.comdaovoice.io8data.mistat.india.xiaomi.com
+daojia.comdaotudashi.comdaovoice.iodashscope.aliyuncs.com8data.mistat.india.xiaomi.com
 ads
 	telemetry7data.mistat.intl.xiaomi.com
 ads
@@ -16300,7 +16354,7 @@ donews.com
 dongao.comdongchedi.comdongchediapp.comdongdianqiu.comdongguantoday.comdongguantong.com.cndongjiao.ccdongjiaoapp.comdongqiudi.comdongting.comdopa.comdoservice.comdot.pubdothantech.comdothework.cndoticloud.com"dotserver.douyucdn.cn
 ads
 douban.com	douban.fmdoubanio.comdoubao-dev.com
-doubao.comdoubaoapps.comdoubaocdn.comdoubo03.com
+doubao.comdoubao.linkdoubaoapps.comdoubaocdn.comdoubo03.com
 doucang.cndoucang.com
 douding.cn
 doudou.com
@@ -16708,7 +16762,7 @@ kanbox.comkancloud.cn
 kanimg.comkankanews.comkankannews.comkanshangjie.comkantianqi.net
 kanxue.comkanzhun.com	kaola.comkaolacdn.comkaopu001.comkaoshibao.comkata.com.cn
 kc9.cnkcbebank.comkcdnvip.com
-kcttpa.com	kd100.comkdocs.cnkdslife.com
+kcttpa.com	kd100.comkdgalaxy.comkdocs.cnkdslife.com
 ke.comkeboyunxiao.comkechuang.orgkechuangai.comkeep.comkeep.com.cnkeepcdn.com	kejet.netkeke.cnkekeniu.comkemen.cn	keniu.comkepuchina.cnkeruyun.com	kesong.coketangpai.comkexinshe.com	keyoo.com	kf.cnkf5.com
 kfc.com.cnkfcbest.comkfomn.cn
 kfzimg.comkgdc.cn	kgimg.com	kglink.cn	kgtest.cnkidsccshow.comkimg.cnkimi.com
@@ -16873,7 +16927,8 @@ mihoyo.commihoyocg.commihoyogift.commihoyomall.commihuas
 mijia.techmijisou.commikecrm.com
 mil.cn
 minapp.com
-mincdn.commindspore.cnmingxuan.storemingyuanfund.commingyuanyun.comminhangshi.comminimaxi.comminitiao.commioffice.cnmiot-spec.org	mipay.com"mipcache.bdstatic.com
+mincdn.commindspore.cnmingxuan.storemingyuanfund.commingyuanyun.comminhangshi.com
+minimax.cnminimaxi.comminitiao.commioffice.cnmiot-spec.org	mipay.com"mipcache.bdstatic.com
 ads
 mipcdn.commiraclevision.commirrorcast.cnmirrors.yun-idc.commisaka-net.top"misc.in.duokanbox.com
 adsmissevan.commissjia.net
@@ -16887,7 +16942,7 @@ mmstat.com
 ads- mobads-pre-config.cdn.bcebos.com
 adsmobads.baidu.com
 ads mobilemsg.youku.com
-adsmobmore.commobsdks.commodaiyun.commodelarts-infer.cnmodelarts-infer.commodelarts-maas.cnmodelarts-maas.commodelers.cnmodernjs.cnmodex.com.cn	moedu.commoer.cn
+adsmobmore.commobsdks.commodaiyun.commodelarts-infer.cnmodelarts-infer.commodelarts-maas.cnmodelarts-maas.commodelers.cnmodelscope.cnmodernjs.cnmodex.com.cn	moedu.commoer.cn
 mofang.commofazhu.com	mogoo.commogu.commogucdn.commogujie.commoji.commoji001.commoji002.commojicdn.commojichina.commojidict.commojidoc.com
 mokahr.commoleecel.commoliranran.commomocdn.commonika.love0monitor.music.qq.com
 ads
@@ -17067,7 +17122,7 @@ qeodns.com
 qeodns.netqftexpay.cnqgzb.com.cnqgzb.net
 qh-cdn.comqh24.com	qhcdn.com	qhimg.comqhimgs0.comqhimgs1.comqhimgs2.comqhimgs3.comqhimgs4.comqhimgs5.comqhimgs6.com	qhmsg.com	qhres.com
 qhres2.comqhstatic.comqhupdate.com
-adsqiancangwms.comqiangbus.comqianjia.comqianliaowang.comqianlima.comqianlong.comqiantucdn.comqianuni.comqianwen.comqianwenai.comqianxin.comqianxincdn.comqianxuecloud.comqianxueyunke.comqianxun.comqianyierp.comqianzhan.comqiaobutang.comqiaqiafood.comqichacha.comqichamao.com
+adsqiancangwms.comqiangbus.comqianjia.comqianliaowang.comqianlima.comqianlong.comqiantucdn.comqianuni.comqianwen.comqianwenai.comqianwenaiapi.comqianxin.comqianxincdn.comqianxuecloud.comqianxueyunke.comqianxun.comqianyierp.comqianzhan.comqiaobutang.comqiaqiafood.comqichacha.comqichamao.com
 qidian.com
 qie.tvqifeiye.comqifu.com	qifu.tech	qihoo.com	qihoo.net
 qihuapi.cnqihucdn.comqijiayoudao.net	qikoo.comqiku.comqikucdn.comqiluyidian.net	qimao.comqingcache.comqingcdn.comqingcloud.comqingdaochina.orgqingdaonews.comqingfuwu.cnqingfuwu.comqingfuwuapi.cnqingfuwucdn.comqingfuwucdn.netqingjiansoft.comqinglue.comqingping.co
@@ -17178,7 +17233,7 @@ shuhai.comshuidichou.comshuidihuzhu.comshuiyaohuo.cnshui
 shutcm.com
 shuwen.comshuxinyc.comshuyifuwu.com.cnshyhhema.com
 shyxhy.comshzq.com
-si12333.cnsichuanair.com	sifou.com
+si12333.cnsichuanair.com	sifou.comsiliconflow.cn
 simei8.comsimuwang.comsinasina.cnsina.comsina.com.cnsina.netsinaapp.comsinaedge.com
 sinaimg.cnsinaimg.com	sinajs.cn
 sinajs.comsinesafe.comsinf-test.netsinf.net
@@ -17295,7 +17350,7 @@ tdnsx1.comtdsdk.cpatrk.net
 adste5.comteachblog.netteambition.comteambition.netteambitionapis.comtebiefuza.cloudtebiefuza.cntebon.com.cn	tec73.com
 techo.chattechwalker.comtechweb.com.cnteemo.cntefscloud.comtefscloud.nettekkenthree.comteleai.com.cnteleows.comtelunsu.nettenant-zone-dev.comtencdns.nettencent-cloud.cntencent-cloud.comtencent-cloud.nettencent-gcloud.com
 tencent.cntencent.comtencent.com.cntencent.designtencent.nettencent.net.cntencentads.com
-adstencentapps.comtencentbyod.comtencentcdb.cntencentcdb.comtencentcdb.com.cntencentclb.cntencentclb.comtencentclb.com.cntencentcloud-aiot.comtencentcloud.comtencentcloudapi.comtencentcloudclub.comtencentcloudcr.comtencentcloudmarket.comtencentcloudns.comtencentcloudsec.comtencentcloudses.comtencentcos.cntencentcos.comtencentcos.com.cntencentcs.cntencentcs.comtencentdayu.comtencentdb.comtencentdevices.comtencentdigitalassistant.comtencentdms.comtencenteiam.comtencentelasticsearch.comtencentid.comtencentidentity.comtencentmiying.comtencentmusic.comtencentproxy.comtencentrio.comtencentstart.comtencenttid.comtencentwemeet.clubtencentwepark.comtencentyun.comtenda.com.cntendbcluster.comtendcloud.com
+adstencentapps.comtencentbyod.comtencentcdb.cntencentcdb.comtencentcdb.com.cntencentclb.cntencentclb.comtencentclb.com.cntencentcloud-aiot.comtencentcloud.comtencentcloudapi.comtencentcloudclub.comtencentcloudcr.comtencentcloudmaas.comtencentcloudmarket.comtencentcloudns.comtencentcloudsec.comtencentcloudses.comtencentcos.cntencentcos.comtencentcos.com.cntencentcs.cntencentcs.comtencentdayu.comtencentdb.comtencentdevices.comtencentdigitalassistant.comtencentdms.comtencenteiam.comtencentelasticsearch.comtencentid.comtencentidentity.comtencentmaas.comtencentmiying.comtencentmusic.comtencentproxy.comtencentrio.comtencentstart.comtencenttid.comtencentwemeet.clubtencentwepark.comtencentyun.comtenda.com.cntendbcluster.comtendcloud.com
 tendis.nettengmed.com
 tenpay.comtenpayglobal.comtenxcloud.com
 tesoon.comtest-cignacmb.com!testads.api.my7v.com
@@ -17521,7 +17576,7 @@ yeepay.com
 yeshen.com	yeshj.com	yesky.com	yeyou.comyeyoucdn.comyeyousg.comyfcache.com
 yfcalc.com	yfcdn.netyfcloud.com	yfdts.net	yfp2p.net
 yfscdn.netygduoyi.comyh31.comyhd.comyhfund.com.cnyhgfb-cn-static.comyibanbianji.com	yicai.com	yiche.comyichengwlkj.comyidianliulan.cnyidianliulan.com	yigao.comyigoonet.comyihaikerry.net.cnyihaodian.comyihaodianimg.comyihedoors.comyihu.comyihuimg.com
-yiigle.comyikaochacha.comyikexue.comyili.comyillionbank.comyingjia360.comyingjiesheng.comyingjiesheng.netyingxiong.comyingyonghui.comyinhang123.netyinxiang.comyinyuetai.comyinzhaowang.comyiqianbao.com
+yiigle.comyikaochacha.comyikexue.comyili.comyillionbank.comyingjia360.comyingjiesheng.comyingjiesheng.netyingxiong.comyingyonghui.comyinhang123.netyinxiang.comyinyuetai.comyinzhaowang.comyiqiaigc.comyiqianbao.com
 yiqifa.com
 yiqifa.org	yisou.comyisu.comyitaifang.com	yiwan.comyiwanzhushou.comyixc.comyixi.tvyiyaojd.comyiyouliao.comyizhibo.comyizhitou.com	yjbys.comyjwujian.cn yk-ssp.ad.youku.com
 ads ykad-data.youku.com
@@ -17600,7 +17655,7 @@ ziyrta.com	zjbyte.cn
 zjbyte.com
 zjbyte.net	zjcdn.com
 zjfcdn.com
-zjgslb.comzjjslawyer.comzjlib.cnzjol.com.cnzjshulong.com	zjstv.comzjxhedu.com	zjytxd.cn	zjytxp.cnzjzs.net	zjzsa.com	zlfund.cnzlinkurl.cnzllinks.comzmengzhu.com	zmifi.comzml81.cn
+zjgslb.comzjjslawyer.comzjlib.cnzjol.com.cnzjshulong.com	zjstv.comzjxhedu.comzjxingyun.xin	zjytxd.cn	zjytxp.cnzjzs.net	zjzsa.com	zlfund.cnzlinkurl.cnzllinks.comzmengzhu.com	zmifi.comzml81.cn
 zmn.cn	zmtqsh.cn
 zmtqsh.comznds.comznnu.com	znztv.com
 zofund.comzol-img.com.cn
@@ -18323,10 +18378,10 @@ hihonor.cnhihonor.comhihonorcdn.comhihonorcloud.comhonor
 HOOLIGAPPScuntempire.comcuntwars.comdirtyleague.comfaptitans.comhooligapps.comslotbitches.comsmutstone.comtownofsins.com
 ò
 HOTSTARhotstar-cdn.nethotstar-labs.comhotstar.comhotstarext.comhsprepack.akamaized.net ^hses[1-7]?\.akamaized\.net$
-Î
+˛
 	HOYOVERSEgenshinimpact.comhonkaiimpact3.comhonkaistarrail.com	hoyo.linkhoyolab.comhoyoverse.com7log-upload-os.hoyoverse.com
 ads
-	telemetryn0vadesktop.comzenlesszonezero.com
+	telemetryn0vadesktop.comstarrails.comzenlesszonezero.com
 Í
 HP
 123-hp.com123hplaserjet.com8008206616.comas-hp.cabaterias-hp.comcampushp.comcolorprotechnology.com
@@ -19768,6 +19823,9 @@ V
 ≠
 MEDIACHINESEGROUPchinapress.com.myenanyang.myguangming.com.mymediachinese.commingpao.commingpaocanada.commingpaomonthly.commingpaotor.commingpaovan.commings-fashion.commings.hkmingshengbao.commingwatch.commpfinance.commpweekly.commysinchew.com	omghk.comsinchew.com.my
 sinchew.mysoccerfanz.com.myyzzk.com
+F
+MEDIASCOPE-RUmediascope.net!tns-counter.ru
+	telemetry
 ,
 MEDIUM
 medium.commedium.systems
@@ -19872,14 +19930,14 @@ msocsp.comcrl.microsoft.commscrl.microsoft.comocsp.microsoft.c
 Ú
 MIDEAhualingdq.com.cn	irsnp.comlittleswan.commdcdn.cn
 meizgd.commidea.cn	midea.commidea.com.cnmideaepayuat.commsmartlife.cnmsmartlife.comsmartmidea.netxiaomaigui.com
- 
+›
 MIHOYObenghuai.combh3.combhsr.comgenshinimpact.comhonkaiimpact3.comhonkaistarrail.com	hoyo.linkhoyolab.comhoyoverse.comjuequling.com7log-upload-os.hoyoverse.com
 ads
 	telemetry1log-upload.mihoyo.com
 ads
 	telemetrymhystatic.com	mhyurl.cn
 mihayo.commihayou.com
-mihoyo.commihoyocg.commihoyogift.commihoyomall.commiyoushe.comn0vadesktop.comthemisweeps.comyuanshen.comzenlesszonezero.com'^.+-mihayo\.akamaized\.net$
+mihoyo.commihoyocg.commihoyogift.commihoyomall.commiyoushe.comn0vadesktop.comstarrails.comthemisweeps.comyuanshen.comzenlesszonezero.com'^.+-mihayo\.akamaized\.net$
 cn
 Ì
 	MIHOYO-CNbenghuai.combh3.combhsr.comjuequling.com1log-upload.mihoyo.com
@@ -20755,7 +20813,7 @@ e
 python.orgpythonhosted.org
 $
 QCCqcc.comqichacha.com
-è<
+æ<
 QCLOUDacctdns.comacctdns.netaegis.qq.comaitransfy.com$ap-bangkok.myqcloud.com
 !cn%ap-bangkok.tencentcos.cn
 !cn)ap-bangkok.tencentcos.com.cn
@@ -20864,7 +20922,7 @@ tdnsv8.net
 tdnsv9.com
 tdnsv9.net
 tdnsx1.com
-techo.chattefscloud.comtefscloud.nettenant-zone-dev.comtencdns.nettencent-cloud.comtencent-cloud.nettencentapps.comtencentbyod.comtencentcdb.cntencentcdb.comtencentcdb.com.cntencentclb.cntencentclb.comtencentclb.com.cntencentcloud-aiot.comtencentcloudapi.comtencentcloudclub.comtencentcloudcr.comtencentcloudmarket.comtencentcloudns.comtencentcloudsec.comtencentcloudses.comtencentcos.cntencentcos.comtencentcos.com.cntencentcs.cntencentcs.comtencentdayu.comtencentdb.comtencentdevices.comtencentdigitalassistant.comtencentdms.comtencenteiam.comtencentelasticsearch.comtencentid.comtencentidentity.comtencentproxy.comtencentrio.comtencenttid.comtencentwemeet.clubtencentwepark.comtencentyun.comtendbcluster.com
+techo.chattefscloud.comtefscloud.nettenant-zone-dev.comtencdns.nettencent-cloud.comtencent-cloud.nettencentapps.comtencentbyod.comtencentcdb.cntencentcdb.comtencentcdb.com.cntencentclb.cntencentclb.comtencentclb.com.cntencentcloud-aiot.comtencentcloudapi.comtencentcloudclub.comtencentcloudcr.comtencentcloudmaas.comtencentcloudmarket.comtencentcloudns.comtencentcloudsec.comtencentcloudses.comtencentcos.cntencentcos.comtencentcos.com.cntencentcs.cntencentcs.comtencentdayu.comtencentdb.comtencentdevices.comtencentdigitalassistant.comtencentdms.comtencenteiam.comtencentelasticsearch.comtencentid.comtencentidentity.comtencentmaas.comtencentproxy.comtencentrio.comtencenttid.comtencentwemeet.clubtencentwepark.comtencentyun.comtendbcluster.com
 tendis.nettestjrzk.net.cntestmeet.cntestwaf.comtgovcloud.com
 tidaas.comtimatrix.com.cntimmerse.comtlivecdn.comtlivemcdn.comtlivepush.comtlivesource.comtourismshow.cntourismuser.cntsparkling.comtx-exhibition.com
 txbyod.com
@@ -21122,9 +21180,9 @@ redhat.org
 j
 REDTUBElivehdcams.com
 rdtcdn.comredtube.comredtube.com.brredtubepremium.com
-/
+B
 REGRU	reg.cloudreg.com
-reg.ru
+reg.ruregprivate.ru
 M
 	REMNAWAVEdocs.rw
 log.rw	remna.devremna.st
@@ -21152,6 +21210,10 @@ rbxtrk.comro-blox.comroadblocks.comroblocks.comroblox-ap
 roblox.com	roblox.de	roblox.dk	roblox.eu	roblox.fr	roblox.hu	roblox.it	roblox.jp	roblox.kr	roblox.mx
 roblox.net
 roblox.org	roblox.ph	roblox.pt	roblox.sk	roblox.tv	roblox.uk	roblox.us	roblox.vnrobloxlabs.comrowblocks.comrowblox.com!d1unuk07s6td74.cloudfront.net d348twzf7a8p5.cloudfront.net95devforum-uploads.s3.dualstack.us-east-2.amazonaws.com doy2mn9upadnk.cloudfront.netB>roblox-load-generator-configuration.s3.us-east-2.amazonaws.com$ roblox-poc.global.ssl.fastly.netrobloxcorp.s.llnwi.net
+‰
+ROBOROCKroborock.cn
+cnroborock.comroborock.com.ruroborock.com.twroborock.com.uaroborock.jproborock.sgroborock.twrockrobo.cn
+cnrockrobo.comrockrobo.net
 ⁄
 ROCKSTARrockstargames.comrockstarnorth.com
 rsg.ms
@@ -21681,6 +21743,8 @@ sumkoo.net	veeqi.netwenmingban.comzhiyuanhe.cnzhiyuanyun.
 |
 SUNINGcnsuning.com	suning.cn
 suning.comsuningcloud.comsuningestate.comsuningholdings.com
+!
+SUNOsuno.aisuno.com
 Ó
 	SUPERCELLboombeach.combrawlstars.combrawlstarsgame.com	clash.comclashmini.comclashofclans.comclashroyale.comclashroyaleapp.comgamesfirsthelsinki.com
 hayday.comhaydaygame.com	mo.coseeurlpcl.comsquadbusters.comsupercell.comsupercell.netsupercellcreators.comsupercellgames.comsupercellid.comsupercellstore.comsupr.clsupercell.helpshift.comsupercell.zendesk.com
@@ -21832,7 +21896,7 @@ telekom.de
 telesec.de
 
 	TEMP-MAILtemp-mail.org
-Àv
+˙v
 TENCENT
 17roco.com
 97ting.comacctdns.comacctdns.netacimg.cnad.browser.qq.com
@@ -22064,8 +22128,8 @@ techo.chatteemo.cntefscloud.comtefscloud.nettenant-zone-
 tencent.cntencent.co.id
 !cntencent.comtencent.com.cntencent.com.hk
 !cntencent.designtencent.nettencent.net.cntencentads.com
-adstencentapps.comtencentbyod.comtencentcdb.cntencentcdb.comtencentcdb.com.cntencentclb.cntencentclb.comtencentclb.com.cntencentcloud-aiot.comtencentcloud.comtencentcloudapi.comtencentcloudclub.comtencentcloudcr.comtencentcloudmarket.comtencentcloudns.comtencentcloudsec.comtencentcloudses.comtencentcos.cntencentcos.comtencentcos.com.cntencentcs.cntencentcs.comtencentdayu.comtencentdb.comtencentdevices.comtencentdigitalassistant.comtencentdms.comtencenteiam.comtencentelasticsearch.comtencentgames.com
-!cntencentid.comtencentidentity.comtencentmiying.comtencentmusic.comtencentproxy.comtencentrio.comtencentstart.comtencenttid.comtencentwemeet.clubtencentwepark.comtencentyun.comtendbcluster.com
+adstencentapps.comtencentbyod.comtencentcdb.cntencentcdb.comtencentcdb.com.cntencentclb.cntencentclb.comtencentclb.com.cntencentcloud-aiot.comtencentcloud.comtencentcloudapi.comtencentcloudclub.comtencentcloudcr.comtencentcloudmaas.comtencentcloudmarket.comtencentcloudns.comtencentcloudsec.comtencentcloudses.comtencentcos.cntencentcos.comtencentcos.com.cntencentcs.cntencentcs.comtencentdayu.comtencentdb.comtencentdevices.comtencentdigitalassistant.comtencentdms.comtencenteiam.comtencentelasticsearch.comtencentgames.com
+!cntencentid.comtencentidentity.comtencentmaas.comtencentmiying.comtencentmusic.comtencentproxy.comtencentrio.comtencentstart.comtencenttid.comtencentwemeet.clubtencentwepark.comtencentyun.comtendbcluster.com
 tendis.nettengmed.com
 tenpay.comtenpayglobal.comtestjrzk.net.cntestmeet.cntestwaf.comtexasholdemcup.cntexasholdemcup.comtexasholdemcup.net	tfogc.comtgovcloud.comtheta.sogoucdn.com
 ads
@@ -22213,11 +22277,18 @@ TIANYANCHAjindidata.comtianyancha.com
 TIDAL	tidal.comtidalhifi.comwimpmusic.com
 
 TIDELIFTtidelift.com
-π
-
-TIKTOK*analytics.tiktok.com
+Ì
+TIKTOK(ads-api.tiktok.com
 !cn
-adsbytedapm.com
+ads'ads-sg.tiktok.com
+!cn
+ads$ads.tiktok.com
+!cn
+ads3analytics-sg.tiktok.com
+!cn
+	telemetry0analytics.tiktok.com
+!cn
+	telemetrybytedapm.com
 !cn
 muscdn.com
 !cn
@@ -22497,10 +22568,11 @@ twilio.com	twilio.jp	tytch.com
 y
 
 TWITCH-ADSads.twitch.tvgql.twitch.tvplaylist.ttvnw.netstatic-cdn.jtvnw.netusher.ttvnw.net
-Ñ
+¶
 TWITTERads-twitter.com
 adscms-twdigitalassets.comperiscope.tvpscp.tvt.cotellapart.comtweetdeck.com	twimg.comtwitpic.comtwitter.biztwitter.com
-twitter.jptwitter.map.fastly.nettwittercommunity.comtwitterflightschool.comtwitterinc.comtwitteroauth.comtwitterstat.ustwtrdns.net	twttr.com	twttr.net	twvid.comvine.co	x.com6o30969.ingest.us.sentry.io
+twitter.jptwitter.map.fastly.nettwittercommunity.comtwitterflightschool.comtwitterinc.comtwitteroauth.comtwitterstat.ustwtrdns.net	twttr.com	twttr.net	twvid.comvine.co	x.com ads-api.twitter.com
+ads6o30969.ingest.us.sentry.io
 ads
 	telemetry
 +
@@ -23104,9 +23176,11 @@ woolite.cn
 cn
 woolite.pl
 woolite.uswoolitecarpet.com
-µ
+˛
 	WORDPRESSvideopress.com	w.orgwordcamp.orgwordpress.comwordpress.networdpress.orgwordpress.tvwp-themes.com
-wp.com	wpvip.com
+wp.com	wpvip.com&stats.wordpress.com
+	telemetrystats.wp.com
+	telemetry
 ∆
 WPS	51dzt.com	docer.com	iciba.comkdocs.cn	kimxz.compapocket.comqwps.cn
 wps.cnwps.com	wpscdn.cn
@@ -23118,10 +23192,11 @@ getwsj.comopinionjournal.comrealestatejournal.comstartupjourna
 WWEwwe.comwwe9.com
 )
 WYNDwynd.networkwyndlabs.ai
-ª
+›
 Xads-twitter.com
 adscms-twdigitalassets.comgrok.comgrokbot.comgrokipedia.comperiscope.tvpscp.tvt.cotellapart.comtweetdeck.com	twimg.comtwitpic.comtwitter.biztwitter.com
-twitter.jptwitter.map.fastly.nettwittercommunity.comtwitterflightschool.comtwitterinc.comtwitteroauth.comtwitterstat.ustwtrdns.net	twttr.com	twttr.net	twvid.comvine.cox.ai	x.com6o30969.ingest.us.sentry.io
+twitter.jptwitter.map.fastly.nettwittercommunity.comtwitterflightschool.comtwitterinc.comtwitteroauth.comtwitterstat.ustwtrdns.net	twttr.com	twttr.net	twvid.comvine.cox.ai	x.com ads-api.twitter.com
+ads6o30969.ingest.us.sentry.io
 ads
 	telemetry
 √
@@ -23269,6 +23344,9 @@ sandai.netthundercdn.comthunderurl.com
 xunlei.com	xycdn.comxycloud.com
 i
 XVIDEOS	xv-ru.comxvideos-ar.comxvideos-cdn.comxvideos-india.comxvideos.com
+D
+YADRO	yadro.comyadro.ru
+	telemetryyadrocom.ru
 Õ
 YAHOOads.yahoo.com
 ads
